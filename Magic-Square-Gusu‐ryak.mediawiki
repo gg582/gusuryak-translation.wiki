@@ -1,4 +1,4 @@
-[[Choi Seok-jeong]]’s [[Gusu-ryak]] contains a number of magic squares, which are introduced on this page. Non-square constructions such as the Jisu Guimundo(Hexagonal Tortoise Problem; HTP) are covered in [[MagicConfiguration/Gusu-ryak]].
+[[Choi Seok-jeong]]’s [[Gusu-ryak]] contains a number of magic squares, which are introduced on this page. Non-square constructions such as the Jisu Guimundo(Hexagonal Tortoise Problem; HTP) are covered in [[Magic Configuration/Gusu-ryak]].
 
 The Gusu-ryak (九數略, “Abbreviated Treatise on the Nine Numbers”) is a mathematical work written around 1700 by Choi Seok-jeong, a scholar and government official of the late Joseon period who served as Chief State Councillor. The book contains a variety of magic squares with combinatorial designs.
 
