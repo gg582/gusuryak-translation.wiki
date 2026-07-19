@@ -14,7 +14,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 洛書四九圖 / 四子各得
 
-![Nakseo Four-Nine Diagram](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/01-saodo-family/%EB%82%99%EC%84%9C%EC%82%AC%EA%B5%AC%EB%8F%84/01_original_graph.png)
+![Nakseo Four-Nine Diagram](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/01-saodo-family/nakseo-sagudo/01_original_graph.png)
 
 * **Numbers used**: 1–20, comprising 20 distinct numbers (*20 numbers employed*).
 * **Structure and arrangement**: Four hexagonal faces are placed on a 3×2 grid and share the central vertices 5, 10, 11, and 16, producing a total of nine palaces (*gung*, 宮). The diagram contains 36 occupied positions when repeated uses are counted.
@@ -43,7 +43,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 洛書五九圖 / 五子各得
 
-![Nakseo Five-Nine Diagram](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/01-saodo-family/%EB%82%99%EC%84%9C%EC%98%A4%EA%B5%AC%EB%8F%84/overview.png)
+![Nakseo Five-Nine Diagram](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/01-saodo-family/nakseo-ogudo/overview.png)
 
 * **Numbers used**: 1–33, comprising 33 distinct numbers.
 * **Structure and arrangement**: Nine cross-shaped palaces are arranged on a 3×3 grid. Each palace consists of a center point and four orthogonally adjacent vertices. Neighboring palaces share edges, producing 45 occupied positions when repeated uses are counted.
@@ -53,7 +53,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 五子各得 / 天數用五圖
 
-![Diagram Using Five Heavenly Numbers](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/02-gakdeuk-series/%EC%98%A4%EC%9E%90%EA%B0%81%EB%93%9D\(%EC%B2%9C%EC%88%98%EC%9A%A9%EC%98%A4%EB%8F%84\)/01_original_graph.png)
+![Diagram Using Five Heavenly Numbers](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/02-gakdeuk-series/ojagakdeuk-five-each-gets/mod5_residue_diagram.svg)
 
 * **Numbers used**: Twenty-one numbers selected from the range 1–24, with 3, 10, and 22 omitted. Their total is 265.
 * **Structure and arrangement**: A vertically convergent structure extending from the upper vertex 19 to the lower vertex 2. It contains a central vertical axis, 19–6–20–5–17–2, and a central horizontal band containing 1, 5, 14, 15, 18, 21, and 23.
@@ -76,7 +76,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 範數用五圖
 
-![Diagram Using Five Standard Numbers](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/05-extra-five/%EB%B2%94%EC%88%98%EC%9A%A9%EC%98%A4%EB%8F%84/01_original_graph.png)
+![Diagram Using Five Standard Numbers](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/05-extra-five/beomsu-yong-odo/01_original_graph.png)
 
 * **Numbers used**: 1–9, comprising nine distinct numbers and ten occupied positions when the shared center is counted twice.
 * **Structure and arrangement**: A cross consisting of horizontal and vertical axes sharing the central value 5. Graph-theoretically, it is a radial tree of the form (S(2,2,2,2)).
@@ -114,7 +114,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 地數用六圖 / 六子各得
 
-![Diagram Using Six Earthly Numbers](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/02-gakdeuk-series/%EC%9C%A1%EC%9E%90%EA%B0%81%EB%93%9D\(%EC%A7%80%EC%88%98%EC%9A%A9%EC%9C%A1%EB%8F%84%EC%99%80%20%EC%A7%80%EC%88%98%EA%B7%80%EB%AC%B8%EB%8F%84\)/%EC%A7%80%EC%88%98%EC%9A%A9%EC%9C%A1%EB%8F%84/01_original_graph.png)
+![Diagram Using Six Earthly Numbers](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/02-gakdeuk-series/yukjagakdeuk-six-each-gets/jisu-yong-yukdo/01_original_graph.png)
 
 * **Numbers used**: 1–20, comprising 20 distinct numbers and 30 occupied positions when shared vertices are counted repeatedly.
 * **Structure and arrangement**: A planar honeycomb configuration in which a central regular hexagon shares vertices with four surrounding regular hexagons positioned above, below, left, and right. The structure contains five hexagons in total.
@@ -124,7 +124,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 地數龜文圖 — 9 Hexagons
 
-![Earthly-Number Tortoiseshell Diagram](https://github.com/gg582/gusuryak-translation/blob/main/english/02-gakdeuk-series/%EC%A7%80%EC%88%98%EA%B7%80%EB%AC%B8%EB%8F%84-9hex-%EC%9B%90%EB%AC%B8%ED%95%B4%EC%84%9D/jisu_9hex_solution.png)
+![Earthly-Number Tortoiseshell Diagram](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/02-gakdeuk-series/jisuguimundo-9hex-interpretation/jisu_9hex_solution.png)
 
 * **Numbers used**: 1–30, comprising 30 distinct numbers and 54 occupied positions under multiplicity counting.
 
@@ -147,7 +147,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 重儀用六圖
 
-![Diagram Using Six Double Principles](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/05-extra-five/%EC%A4%91%EC%9D%98%EC%9A%A9%EC%9C%A1%EB%8F%84/01_original_graph.png)
+![Diagram Using Six Double Principles](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/05-extra-five/jungui-yong-yukdo/01_original_graph.png)
 
 * **Numbers used**: 1–16, comprising 16 distinct numbers and 24 occupied positions under multiplicity counting.
 * **Structure and arrangement**: Four six-element groups are positioned above, below, left, and right. Each pair of adjacent groups shares two values.
@@ -182,7 +182,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 洛書七九圖 / 七子各得
 
-![Nakseo Seven-Nine Diagram](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/01-saodo-family/%EB%82%99%EC%84%9C%EC%B9%A0%EA%B5%AC%EB%8F%84/pattern_corrected.png)
+![Nakseo Seven-Nine Diagram](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/01-saodo-family/nakseo-chilgudo/rotation_corrected_overview.png)
 
 * **Numbers used**: 1–63, partitioned into 63 distinct numbers without repetition.
 * **Structure and arrangement**: Seven numbers are assigned to each of nine palaces. The central number of each palace follows the arrangement of the Lo Shu magic square. The diagram symbolizes either the Big Dipper or the seven *qi* (七氣).
@@ -207,7 +207,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 七子各得
 
-![Seven-Element Gakdeuk](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/02-gakdeuk-series/%EC%B9%A0%EC%9E%90%EA%B0%81%EB%93%9D-%EC%9D%BC%EA%B3%B1%EC%9D%B4-%EB%94%B0%EB%A1%9C%EB%94%B0%EB%A1%9C/%E4%B8%83%E5%AD%90%E5%90%84%E5%BE%97_%EC%98%88%EC%8B%9C.png)
+![Seven-Element Gakdeuk](https://github.com/gg582/gusuryak-translation/blob/main/english/02-gakdeuk-series/chiljagakdeuk-seven-each-gets/figures/base_layout.png)
 
 * **Numbers used**: Thirty-one distinct numbers from the range 1–35. The values 1, 6, 24, and 34 are each used twice.
 * **Structure and arrangement**: A five-directional cross consisting of upper, lower, left, right, and central clusters. Each cluster contains one central vertex and six surrounding positions arranged as the vertices of a regular hexagon.
@@ -223,7 +223,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 章策用七圖
 
-![Diagram Using Seven Counting Stalks](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/05-extra-five/%EC%9E%A5%EC%B1%85%EC%9A%A9%EC%B9%A0%EB%8F%84/01_original_graph.png)
+![Diagram Using Seven Counting Stalks](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/05-extra-five/jangchaek-yong-chil-do/01_original_graph.png)
 
 * **Numbers used**: 1–19, comprising 19 distinct numbers and 21 occupied positions under multiplicity counting.
 * **Structure and arrangement**: A star-shaped structure consisting of three seven-position axes intersecting at the shared center 7. The axes extend at angles of 90°, 150°, and 30°.
@@ -253,7 +253,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 洛書八九圖 / 五八井田圖
 
-![Five-Eight Well-Field Diagram](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/01-saodo-family/%EB%82%99%EC%84%9C%ED%8C%94%EA%B5%AC%EB%8F%84/ojungto_pattern.png)
+![Five-Eight Well-Field Diagram][(https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/01-saodo-family/%EB%82%99%EC%84%9C%ED%8C%94%EA%B5%AC%EB%8F%84/ojungto_pattern.png](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/01-saodo-family/nakseo-palgudo/ojungto_pattern.png)
 
 * **Numbers used**: The integers 1–40.
 * **Structure and arrangement**: A forty-cell lattice based on a traditional 7×7 well-field structure shaped like the character 井, with nine spaces left empty.
@@ -263,7 +263,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 八子各得
 
-![Eight-Element Gakdeuk](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/02-gakdeuk-series/%ED%8C%94%EC%9E%90%EA%B0%81%EB%93%9D/01_original_graph.png)
+![Eight-Element Gakdeuk](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/02-gakdeuk-series/paljagakdeuk-eight-each-gets/01_original_graph.png)
 
 * **Numbers used**: 1–40, comprising 40 distinct numbers, with no repeated occupation beyond the forty positions.
 * **Structure and arrangement**: A cross-shaped system of upper, lower, left, right, and central palaces. Each palace is based on a 3×3 grid with the center removed, leaving eight positions arranged as an 8-cycle.
@@ -293,7 +293,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 奇策用八圖
 
-![Diagram Using Eight Odd Counting Stalks](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/05-extra-five/%EA%B8%B0%EC%B1%85%EC%9A%A9%ED%8C%94%EB%8F%84/01_original_graph.png)
+![Diagram Using Eight Odd Counting Stalks](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/05-extra-five/gichaek-yong-paldo/01_original_graph.png)
 
 * **Numbers used**: 1–24, comprising 24 distinct numbers and 32 occupied positions under multiplicity counting.
 * **Structure and arrangement**: Four regular octagons surround a central square, forming a fragment of the 4.8.8 tessellation. Adjacent octagons share one edge, or two vertices.
@@ -320,7 +320,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 中卦用八圖 / 八陣圖 / 武侯陣圖
 
-![Diagram Using Eight Central Trigrams](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/07-extra-two/%EC%A4%91%EA%B4%98%EC%9A%A9%ED%8C%94%EB%8F%84/eight_formation_diagram_corrected.png)
+![Diagram Using Eight Central Trigrams](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/07-extra-two/junggwae-yong-paldo/eight_formation_diagram_corrected.png)
 
 * **Numbers used**: 1–64, partitioned into 64 distinct numbers without repetition.
 
@@ -350,6 +350,8 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 ### Diagram Using Nine Marquis Stalks
 
 ### 侯策用九圖
+
+![Huchaek-yonggudo](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/07-extra-two/huchaek-yong-gudo/Huchaek-yong-gudo(%E4%BE%AF%E7%AD%96%E7%94%A8%E4%B9%9D%E5%9C%96).png)
 
 * **Numbers used**: Seventy-two numbers selected from the range 1–73, filling 72 positions.
 * **Structure and arrangement**: Nine formations arranged in a 3×3 layout. Each formation consists of four opposing pairs positioned above, below, left, and right, with two numbers in each pair.
@@ -393,7 +395,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 象上用九圖
 
-![Diagram Using Nine Upper Images](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/05-extra-five/%EC%A4%91%EC%83%81%EC%9A%A9%EA%B5%AC%EB%8F%84/01_original_graph.png)
+![Diagram Using Nine Upper Images](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/05-extra-five/jungsang-yong-gudo/01_original_graph.png)
 
 * **Numbers used**: 1–33, comprising 33 distinct numbers and 72 occupied positions under multiplicity counting.
 * **Structure and arrangement**: An eight-directional, star-shaped spider structure whose rays share the central value 9.
