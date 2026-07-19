@@ -253,7 +253,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 洛書八九圖 / 五八井田圖
 
-![Five-Eight Well-Field Diagram][(https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/01-saodo-family/%EB%82%99%EC%84%9C%ED%8C%94%EA%B5%AC%EB%8F%84/ojungto_pattern.png](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/01-saodo-family/nakseo-palgudo/ojungto_pattern.png)
+![Five-Eight Well-Field Diagram](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/01-saodo-family/nakseo-palgudo/ojungto_pattern.png)
 
 * **Numbers used**: The integers 1–40.
 * **Structure and arrangement**: A forty-cell lattice based on a traditional 7×7 well-field structure shaped like the character 井, with nine spaces left empty.
