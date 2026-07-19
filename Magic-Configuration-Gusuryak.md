@@ -84,15 +84,11 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
   * The sum along each axis is **25**. Under multiplicity counting,
 
-    [
-    2 \times 25 = 45 + 5.
-    ]
+        2 × 25 = 45 + 5.
 
   * The four pairs of arms opposite one another across the center 5 all sum to 10:
 
-    [
-    (1,9),\ (2,8),\ (3,7),\ (4,6).
-    ]
+        (1, 9), (2, 8), (3, 7), (4, 6).
 
   * When read from left to right, the horizontal axis follows the sequence 3 (Wood) → 7 (Fire) → 5 (Earth) → 4 (Metal) → 6 (Water). Thus, all five phases are arranged in the traditional productive cycle (*xiangsheng*, 相生).
 
@@ -132,9 +128,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 * **Mathematical property**: The sum of the six vertices of every hexagon is the constant **93**:
 
-  [
-  9 \times 93 = 837.
-  ]
+      9 × 93 = 837.
 
 * **Distinctive feature**: The reconstruction agrees exactly with the annotations:
 
@@ -155,22 +149,18 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
   * The sum of each group is the constant **51**:
 
-    [
-    4 \times 51 = 136 + 68.
-    ]
+        4 × 51 = 136 + 68.
 
   * Only the upper and lower groups decompose completely into three complementary pairs summing to 17:
 
-    * Upper group: ((1,16), (6,11), (7,10))
-    * Lower group: ((2,15), (5,12), (8,9))
+    * Upper group: ((1, 16), (6, 11), (7, 10))
+    * Lower group: ((2, 15), (5, 12), (8, 9))
 
     This produces an asymmetrically coordinated relationship with the left and right groups.
 
   * The sequence of row sums, ordered by y-coordinate,
 
-    [
-    17,\ 13,\ 17,\ 21,\ 21,\ 17,\ 13,\ 17,
-    ]
+        17, 13, 17, 21, 21, 17, 13, 17,
 
     is a perfect palindrome.
 
@@ -213,9 +203,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 * **Structure and arrangement**: A five-directional cross consisting of upper, lower, left, right, and central clusters. Each cluster contains one central vertex and six surrounding positions arranged as the vertices of a regular hexagon.
 * **Mathematical property**: The sum of each of the five clusters is the constant **120**. Their center values,
 
-  [
-  {1,2,3,4,5},
-  ]
+      {1, 2, 3, 4, 5},
 
   form a complete residue system modulo 5.
 
@@ -231,9 +219,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
   * The sum of each axis is the constant **68**:
 
-    [
-    3 \times 68 = 190 + 2 \times 7.
-    ]
+        3 × 68 = 190 + 2 × 7.
 
   * The sums of the three concentric hexagonal rings around the center are all exactly **61**, producing complete radial balance.
 
@@ -271,9 +257,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
   * Eight numbers are assigned to each of five palaces, and the sum of every palace is the constant **164**:
 
-    [
-    5 \times 164 = 820.
-    ]
+        5 × 164 = 820.
 
   * The four corner values of the central palace—30, 21, 31, and 36—function as topological gateways connecting it to the four outer palaces.
 
@@ -301,9 +285,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
   * The sum of each octagon is the constant **100**:
 
-    [
-    4 \times 100 = 300 + 100.
-    ]
+        4 × 100 = 300 + 100.
 
   * Within each octagon, the four shared vertices sum to exactly **50**, while the four unique vertices also sum to exactly **50**. Each octagonal total is therefore divided into two equal halves.
 
@@ -328,9 +310,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 * **Mathematical property**: The sum of each of the eight formations is the constant **260**:
 
-  [
-  8 \times 260 = 2080.
-  ]
+      8 × 260 = 2080.
 
 * **Correction**: The manuscript transcription duplicated 14 and 22 while omitting 20 and 29, breaking the sums of four formations. The diagram was fully restored through a minimal correction that preserves the transformation relation between the formations at row 1, column 2 and row 2, column 1.
 
@@ -373,9 +353,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
   * The sum of each of the five palaces is the constant **207**:
 
-    [
-    5 \times 207 = 1035.
-    ]
+        5 × 207 = 1035.
 
   * The sum of the four corner values is exactly **92 in every palace**, giving the diagram a strong positional invariant.
 
@@ -403,9 +381,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
   * The sums of the four nine-position axes are all **147**:
 
-    [
-    4 \times 147 = 561 + 3 \times 9.
-    ]
+        4 × 147 = 561 + 3 × 9.
 
   * The four concentric octagonal rings around the center each sum to **138**. Including the central value 9 raises each total to 147.
 
@@ -438,11 +414,9 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
   * **Sum of diametrically opposite complementary pairs**: Two values in centrally opposite positions always sum to **271**. All 135 pairs satisfy this condition exactly.
 
-  * **Sum of ring (k)**: The sum of the (k)-th concentric ring, for (k=1,\ldots,9), is
+  * **Sum of ring k**: The sum of the k-th concentric ring, for k = 1, …, 9, is
 
-    [
-    813k.
-    ]
+        813k.
 
     The ring sums are therefore 813, 1626, and so forth, up to 7317.
 
@@ -450,9 +424,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
   * **Sums of the six sectors**: When the hexagon is divided into six sectors of 45 cells each, their sums are either **6097 or 6098**:
 
-    [
-    6097,\ 6098,\ 6098,\ 6098,\ 6097,\ 6097.
-    ]
+        6097, 6098, 6098, 6098, 6097, 6097.
 
   * **Sums of the six rays**: The six rays extending outward from the center, each containing nine cells, sum to either **1219 or 1220**.
 
@@ -460,9 +432,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
   * **Sum of the six corner values**: The six values at the outer vertices structurally sum to
 
-    [
-    813 = 3 \times 271.
-    ]
+        813 = 3 × 271.
 
 * **Significance and analysis**: This is a distinctive large-scale hexagonal-grid diagram recorded by Choi Seok-jeong in *Gusuryak*. Modern combinatorial-search methods, including simulated annealing, have demonstrated that multiple exact reconstructions satisfying all conditions exist. The diagram also obeys a theorem concerning the symmetry of diametrically opposed residue classes modulo 5, which generalizes to arbitrary modulus (N).
 
@@ -476,6 +446,6 @@ The diagrams in *Gusuryak* begin with structures related to conventional square-
 
 2. **Shared-vertex family**: The Diagram Using Six Double Principles, consisting of four groups, and the Diagram Using Eight Odd Counting Stalks, consisting of four octagons, use shared vertices between neighboring groups as hinges through which globally equal group sums are achieved.
 
-3. **Complementary-coupling family**: Zhuge Liang’s Eight Formations Diagram, also called the Diagram Using Eight Central Trigrams, and the Diagram Using Nine Marquis Stalks arrange complementary pairs of numbers from a range (1,\ldots,N) in symmetric directions. These structures maintain stable partial sums through large-scale complementary coupling.
+3. **Complementary-coupling family**: Zhuge Liang’s Eight Formations Diagram, also called the Diagram Using Eight Central Trigrams, and the Diagram Using Nine Marquis Stalks arrange complementary pairs of numbers from the range 1, …, N in symmetric directions. These structures maintain stable partial sums through large-scale complementary coupling.
 
 4. **Error reconstruction**: Diagrams damaged by engraving or transcription errors in historical editions, including the Nakseo Seven-Nine Diagram and the Eight Formations Diagram, have been completely reconstructed through modern combinatorics and mixed-integer linear programming. The resulting minimal corrections preserve the symmetry and numerical invariants of the original diagrams.
