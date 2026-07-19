@@ -365,7 +365,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 九子各得
 
-![Nine-Element Gakdeuk](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/02-gakdeuk-series/%EA%B5%AC%EC%9E%90%EA%B0%81%EB%93%9D/01_original_graph.png)
+![Nine-Element Gakdeuk](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/02-gakdeuk-series/gujagakdeuk-nine-each-gets/01_original_graph.png)
 
 * **Numbers used**: 1–45, comprising 45 distinct numbers and 45 occupied positions.
 * **Structure and arrangement**: A cross-shaped system of upper, lower, left, right, and central palaces. Each palace is a completely filled 3×3 grid containing nine numbers. The entire central palace connects to all four outer palaces and forms the topological center of the complete graph.
