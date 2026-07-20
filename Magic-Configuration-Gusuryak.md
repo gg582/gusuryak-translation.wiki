@@ -339,6 +339,22 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ---
 
+#### Librewiki's Corrected Version
+
+![HuchaekYongGudo](https://image.librewiki.net/c/cd/Magic_Square_Complex_Diagram.png)
+
+Librewiki corrected the Huchekyonggudo (Layout for Back-cover Magic Square) differently.
+
+It is explained as follows:
+
+As shown in the diagram above, this refers to a magic square where 13 octagons and 12 squares are arranged, the sum of the eight numbers forming each octagon is equal, and the sum of the four numbers forming each square is also equal. There are a total of 72 elements from 1 to 72, where the sum of the eight numbers forming an octagon is 292, and the sum of the four numbers forming a square is 146.
+
+First, in this magic square, if you make the two elements forming the diagonal sides (↗, ↘) of the octagons add up to 73, the sum of the eight numbers forming an octagon naturally induces to 73 × 4 = 292. Then, as in the magic square above, numbers from 1 to 36 are arranged in the turquoise-colored sections. Numbers are filled in an increasing order by 1 from the top, based on the turquoise-colored section, so that the sum of the two elements on the left side of the leftmost square becomes 74. Next, using the same strategy for the right side of the octagons, filling in the numbers from top to bottom in an increasing order by 1 based on the turquoise-colored section naturally makes the sum of the two elements on the right side of the left square 72, thereby satisfying the condition for the square's four-number sum of 146. Furthermore, if the three left octagons are filled with numbers from 1 to 12 and 61 to 72, the three middle octagons can be filled in the same manner with numbers from 13 to 24 and 49 to 60, and the three right octagons can also be filled with numbers from 25 to 48. This method can be generalized and extended to cases where the regular octagon/regular square arrangement forms a (8,8,4) truncated square tiling, and the regular octagons are arranged in a rectangular grid.
+
+---
+
+Following this explanation, the characteristics of the Huchekyonggudo change to some extent.
+
 ## 6. Nine-Element Gakdeuk Family
 
 ### Nine-Element Gakdeuk
