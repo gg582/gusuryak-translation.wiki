@@ -345,6 +345,8 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 Librewiki corrected the Huchekyonggudo (Layout for Back-cover Magic Square) differently.
 
+This follows Choi's instruction better.
+
 It is explained as follows:
 
 As shown in the diagram above, this refers to a magic square where 13 octagons and 12 squares are arranged, the sum of the eight numbers forming each octagon is equal, and the sum of the four numbers forming each square is also equal. There are a total of 72 elements from 1 to 72, where the sum of the eight numbers forming an octagon is 292, and the sum of the four numbers forming a square is 146.
