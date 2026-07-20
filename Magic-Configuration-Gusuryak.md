@@ -590,7 +590,7 @@ The script checks:
 
 * **Numbers used**: 1–270, comprising 270 distinct numbers.
 
-* **Structure and arrangement**: A regular hexagonal grid with ten cells along each side. The complete grid contains 271 cells, but the center is left empty according to the principle of **leaving one void** (*heoyi*, 虛一), producing 270 occupied cells. The outermost ring contains 54 cells, and the central horizontal line (*junggo*, 中觚) contains 19 cells.
+* **Structure and arrangement**: A regular hexagonal grid with ten cells along each side. The complete grid contains 271 cells, but the center is left empty according to the principle of **leaving one void** (*heoyil*, 虛一), producing 270 occupied cells. The outermost ring contains 54 cells, and the central horizontal line (*junggo*, 中觚) contains 19 cells.
 
 * **Mathematical properties and invariants**:
 
