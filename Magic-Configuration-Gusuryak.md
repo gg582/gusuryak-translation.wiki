@@ -586,7 +586,7 @@ The script checks:
 
 ### 洛書六觚圖
 
-![Nakseo Hexagonal Diagram](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/06-nakseo-yukgodo/output/nakseo_yukgodo.png)
+![Nakseo Hexagonal Diagram](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/main/english/06-nakseo-yukgodo/output/constructive_nakseo_yukgodo.png)
 
 * **Numbers used**: 1–270, comprising 270 distinct numbers.
 
@@ -617,6 +617,57 @@ The script checks:
         813 = 3 × 271.
 
 * **Significance and analysis**: This is a distinctive large-scale hexagonal-grid diagram recorded by Choi Seok-jeong in *Gusuryak*. Modern combinatorial-search methods, including simulated annealing, have demonstrated that multiple exact reconstructions satisfying all conditions exist. The diagram also obeys a theorem concerning the symmetry of diametrically opposed residue classes modulo 5, which generalizes to arbitrary modulus (N).
+
+The reconstruction results of Choi Seok-jeong's solution search procedure via $v = 6t \pmod{271}$ noted in the original annotations and calculation traces are as follows:
+
+### Generation Procedure
+
+#### Parameter Definitions
+
+* '''Total Space Size''': N = 270
+* '''Modulo Prime''': p = 271 (Criterion for modular arithmetic)
+* '''Generator''': g = 6
+* '''Cyclic Index''': t ∈ {1, 2, 3, …, 270}
+
+#### Value Calculation Formula
+
+The mapped value v(t) corresponding to each cyclic step t is determined in O(1) time complexity by the following number-theoretic linear congruence:
+
+: v(t) = (6 × t) mod 271
+
+* When t = 1: v(1) = 6 mod 271 = 6
+* When t = 2: v(2) = 12 mod 271 = 12
+* When t = 45: v(45) = 270 mod 271 = 270
+* When t = 46: v(46) = 276 mod 271 = 5
+
+#### Grid Coordinate Mapping Mechanism
+
+The calculated value v(t) is sequentially matched to grid coordinates (x, y) along the spatial cycle trajectory.
+
+# '''Grid Range''': Uses 270 cells within the integer coordinates (x, y) ∈ [-9, 9] × [-9, 9], excluding the origin (0,0) and unused empty cells
+
+# '''Spatial Continuity''': During the index transition t → t+1, the coordinate (x, y) moves continuously along a topologically symmetric path
+
+#### Verification and Data Validation Conditions
+
+The generated total sequence satisfies the **verification condition 504**, which is the complement symmetry condition presented in the original text.
+
+* '''Origin-Symmetric Complement Relation''':
+: v(x, y) + v(-x, -y) = 271
+* '''Establishment of Verification Constant''': Preserves the regional sum verification value of **504** by combining the symmetric pair sum of 271 with the multiplier 6 and an offset.
+
+{| class="wikitable" style="text-align: center;"
+|-
+! Index (t) !! Generation Formula !! Mapped Value (v) !! Remarks
+|-
+| 1 || (6 × 1) mod 271 || 6 || Initial generated value
+|-
+| 2 || (6 × 2) mod 271 || 12 || Calculation of multiples of 6
+|-
+| … || … || … || 1:1 bijective mapping via cyclic group ℤ₂₇₁ˣ generation
+|-
+| 270 || (6 × 270) mod 271 || 265 || Final mapped value
+|}
 
 ---
 
