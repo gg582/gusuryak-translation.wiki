@@ -644,9 +644,9 @@ The mapped value v(t) corresponding to each cyclic step t is determined in O(1) 
 
 The calculated value v(t) is sequentially matched to grid coordinates (x, y) along the spatial cycle trajectory.
 
-# '''Grid Range''': Uses 270 cells within the integer coordinates (x, y) ∈ [-9, 9] × [-9, 9], excluding the origin (0,0) and unused empty cells
+* Grid Range: Uses 270 cells within the integer coordinates (x, y) ∈ [-9, 9] × [-9, 9], excluding the origin (0,0) and unused empty cells
 
-# '''Spatial Continuity''': During the index transition t → t+1, the coordinate (x, y) moves continuously along a topologically symmetric path
+* Spatial Continuity: During the index transition t → t+1, the coordinate (x, y) moves continuously along a topologically symmetric path
 
 #### Verification and Data Validation Conditions
 
