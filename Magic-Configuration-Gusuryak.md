@@ -197,7 +197,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 
 ### 七子各得
 
-![Seven-Element Gakdeuk](https://github.com/gg582/gusuryak-translation/blob/main/english/02-gakdeuk-series/chiljagakdeuk-seven-each-gets/figures/base_layout.png)
+![Seven-Element Gakdeuk](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/graphs/english/02-gakdeuk-series/chiljagakdeuk-seven-each-gets/figures/base_layout.png)
 
 * **Numbers used**: Thirty-one distinct numbers from the range 1–35. The values 1, 6, 24, and 34 are each used twice.
 * **Structure and arrangement**: A five-directional cross consisting of upper, lower, left, right, and central clusters. Each cluster contains one central vertex and six surrounding positions arranged as the vertices of a regular hexagon.
