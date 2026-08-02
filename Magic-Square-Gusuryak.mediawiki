@@ -1,4 +1,4 @@
-[[Choi Seok-jeong]]’s [[Gusuryak]] contains a number of magic squares, which are introduced on this page. Non-square constructions such as the Jisu Guimundo(Hexagonal Tortoise Problem; HTP) are covered in [[Magic Configuration/Gusuryak]].
+[[Choi Seok-jeong]]’s [[Gusuryak]] contains a number of magic squares, which are introduced on this page. Non-square constructions such as the Jisu Guimundo(Hexagonal Tortoise Problem; HTP) are covered in [[Magic-Configuration-Gusuryak]].
 
 The Gusu-ryak (九數略, “Abbreviated Treatise on the Nine Numbers”) is a mathematical work written around 1700 by Choi Seok-jeong, a scholar and government official of the late Joseon period who served as Chief State Councillor. The book contains a variety of magic squares with combinatorial designs.
 
@@ -259,7 +259,7 @@ This is a 6×6 magic square in which every row, column, and main diagonal sums t
 == Composite magic squares ==
 
 === Gusudo (九數圖) ===
-The integers from 1 to 81 are arranged to form a [[마방진|magic square]], while each small 3×3 block also forms a [[준마방진|semimagic square]]. Every row, column, and main diagonal sums to 369. The internal 3×3 subgrids likewise exhibit magic-square properties or regular sum patterns.
+The integers from 1 to 81 are arranged to form a [https://en.wikipedia.org/wiki/Magic_square magic square], while each small 3×3 block also forms a [https://en.wikipedia.org/wiki/Magic_square#Semimagic_square semimagic square]. Every row, column, and main diagonal sums to 369. The internal 3×3 subgrids likewise exhibit magic-square properties or regular sum patterns.
 
 ==== Example 1 ====
 {| class="wikitable" style="text-align: center; margin: 1em auto;"
@@ -306,7 +306,7 @@ The integers from 1 to 81 are arranged to form a [[마방진|magic square]], whi
 |}
 
 == Orthogonal Latin squares ==
-These constructions form order-9 [[라틴방진|Latin squares]] in both rows and columns. Choi Seok-jeong recorded an order-9 pair of orthogonal Latin squares—a pandiagonal-like square built from orthogonal components—and thereby made the earliest known discovery of such a construction around 1700. The Parent-Number Diagrams (母數圖) encode the coordinates of the base pair, while the Child-Number Diagrams (子數圖) encode the products of the two components. Both are presented in positive (陽圖) and negative (陰圖) forms with different placement principles.
+These constructions form order-9 [https://en.wikipedia.org/wiki/Latin_square Latin squares] in both rows and columns. Choi Seok-jeong recorded an order-9 pair of orthogonal Latin squares—a pandiagonal-like square built from orthogonal components—and thereby made the earliest known discovery of such a construction around 1700. The Parent-Number Diagrams (母數圖) encode the coordinates of the base pair, while the Child-Number Diagrams (子數圖) encode the products of the two components. Both are presented in positive (陽圖) and negative (陰圖) forms with different placement principles.
 
 === Gugumosu Byeongung Positive Diagram (九九母數變宮陽圖) ===
 This orthogonal Latin-square construction is formed by combining the base pair (a, b) from two Latin squares.
@@ -614,17 +614,17 @@ This grid design employs reflection symmetry.
 {| class="wikitable" style="text-align: center; margin: 1em auto;"
 ! Coordinate (row, column) !! Original value !! Corrected value !! Numerical change
 |-
-| (row 2, column 1) || 16 || 11 || -5
+| (row 2, column 1) || 16 || 11 || <nowiki>−5</nowiki>
 |-
-| (row 2, column 10) || 85 || 86 || +1
+| (row 2, column 10) || 85 || 86 || <nowiki>+1</nowiki>
 |-
-| (row 6, column 1) || 42 || 52 || +10
+| (row 6, column 1) || 42 || 52 || <nowiki>+10</nowiki>
 |-
-| (row 6, column 10) || 49 || 59 || +10
+| (row 6, column 10) || 49 || 59 || <nowiki>+10</nowiki>
 |-
-| (row 9, column 1) || 85 || 86 || +1
+| (row 9, column 1) || 85 || 86 || <nowiki>+1</nowiki>
 |-
-| (row 9, column 10) || 16 || 11 || -5
+| (row 9, column 10) || 16 || 11 || <nowiki>−5</nowiki>
 |}
 
 
@@ -683,17 +683,15 @@ This corrected magic square preserves the original arrangement while forming a c
 {| class="wikitable" style="text-align: center; margin: 1em auto;"
 ! Coordinate (row, column) !! Original value !! Corrected value !! Numerical change
 |-
-| (row 2, column 3) || 47 || 54 || +7
+| (row 2, column 3) || 47 || 54 || <nowiki>+7</nowiki>
 |-
-| (row 2, column 8) || 54 || 47 || -7
+| (row 2, column 8) || 54 || 47 || <nowiki>−7</nowiki>
 |-
-| (row 5, column 3) || 59 || 42 || -17
+| (row 5, column 3) || 59 || 42 || <nowiki>−17</nowiki>
 |-
-| (row 5, column 8) || 32 || 59 || +27
+| (row 5, column 8) || 32 || 59 || <nowiki>+27</nowiki>
 |-
-| (row 6, column 3) || 42 || 32 || -10
+| (row 6, column 3) || 42 || 32 || <nowiki>−10</nowiki>
 |}
 
 == Notes ==
-
-[[Category:Magic squares]]

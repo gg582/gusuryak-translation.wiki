@@ -57,6 +57,5 @@
 
 ## References
 
-[[MacTutor Biography](https://mathshistory.st-andrews.ac.uk/Biographies/Choi_Seok-jeong/)](https://mathshistory.st-andrews.ac.uk/Biographies/Choi_Seok-jeong/)
-
-[[Korean Wikipedia](https://ko.wikipedia.org/wiki/%EC%B5%9C%EC%84%9D%EC%A0%95)](https://ko.wikipedia.org/wiki/%EC%B5%9C%EC%84%9D%EC%A0%95)
+* [MacTutor Biography](https://mathshistory.st-andrews.ac.uk/Biographies/Choi_Seok-jeong/)
+* [Korean Wikipedia](https://ko.wikipedia.org/wiki/%EC%B5%9C%EC%84%9D%EC%A0%95)

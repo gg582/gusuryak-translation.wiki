@@ -6,6 +6,20 @@ In addition to conventional magic squares based on rectangular grids, the book c
 
 These diagrams share the **Gakdeuk principle**, meaning that “a specified number of elements (*ja*, 子) each obtain the same partial sum.” They achieve highly structured numerical balance through symmetry and the traditional Five Phases classification, which can be interpreted mathematically as classification modulo 5. The diagrams are introduced below according to the number of elements contained in each Gakdeuk group.
 
+### Five Phases (五行) and Modulo-5 Classification
+
+Whenever this document refers to a “mod-5 group” or “Five Phases class,” it means the residue class of a number modulo 5, matched to the Five Phases as follows.
+
+| Residue mod 5 | Phase | Representative elements |
+| ---: | :--- | :--- |
+| 1 | Water (水, *su*) | 1, 6, 11, 16, 21, … |
+| 2 | Fire (火, *hwa*) | 2, 7, 12, 17, 22, … |
+| 3 | Wood (木, *mok*) | 3, 8, 13, 18, 23, … |
+| 4 | Metal (金, *geum*) | 4, 9, 14, 19, 24, … |
+| 0 | Earth (土, *to*) | 5, 10, 15, 20, 25, … |
+
+For example, when the integers 1–20 are partitioned by this scheme, each group contains four numbers. The group sums are Water…34, Fire…38, Wood…42, Metal…46, and Earth…50—an arithmetic progression with common difference 4 and mean 42.
+
 ---
 
 ## 1. Four-Element Gakdeuk Family
@@ -175,7 +189,7 @@ These diagrams share the **Gakdeuk principle**, meaning that “a specified numb
 ![Nakseo Seven-Nine Diagram](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/graphs/english/01-saodo-family/nakseo-chilgudo/rotation_corrected_overview.png)
 
 * **Numbers used**: 1–63, partitioned into 63 distinct numbers without repetition.
-* **Structure and arrangement**: Seven numbers are assigned to each of nine palaces. The central number of each palace follows the arrangement of the Lo Shu magic square. The diagram symbolizes either the Big Dipper or the seven *qi* (七氣).
+* **Structure and arrangement**: Seven numbers are assigned to each of nine palaces. The central number of each palace follows the arrangement of the Lo Shu magic square.
 * **Mathematical property**: The sum of each palace is the constant **224**. The total over all nine palaces is 2016.
 * **Error correction**: Several numbers in the manuscript were faint and consequently produced OCR errors. After verifying the total-sum and partial-sum constraints, the original arrangement was fully reconstructed using modern mixed-integer linear programming (MILP).
 
@@ -618,22 +632,24 @@ The script checks:
 
 * **Significance and analysis**: This is a distinctive large-scale hexagonal-grid diagram recorded by Choi Seok-jeong in *Gusuryak*. Modern combinatorial-search methods, including simulated annealing, have demonstrated that multiple exact reconstructions satisfying all conditions exist. The diagram also obeys a theorem concerning the symmetry of diametrically opposed residue classes modulo 5, which generalizes to arbitrary modulus (N).
 
-The reconstruction results of Choi Seok-jeong's solution search procedure via $v = 6t \pmod{271}$ noted in the original annotations and calculation traces are as follows:
+The reconstruction results of [Choi Seok-jeong](Choi-Seok-jeong)'s solution search procedure via $v = 6t \pmod{271}$ noted in the original annotations and calculation traces are as follows:
 
 ### Generation Procedure
 
 #### Parameter Definitions
 
-* '''Total Space Size''': N = 270
-* '''Modulo Prime''': p = 271 (Criterion for modular arithmetic)
-* '''Generator''': g = 6
-* '''Cyclic Index''': t ∈ {1, 2, 3, …, 270}
+* **Total Space Size**: N = 270
+* **Modulo Prime**: p = 271 (Criterion for modular arithmetic)
+* **Generator**: g = 6
+* **Cyclic Index**: t ∈ {1, 2, 3, …, 270}
 
 #### Value Calculation Formula
 
 The mapped value v(t) corresponding to each cyclic step t is determined in O(1) time complexity by the following number-theoretic linear congruence:
 
-: v(t) = (6 × t) mod 271
+```
+v(t) = (6 × t) mod 271
+```
 
 * When t = 1: v(1) = 6 mod 271 = 6
 * When t = 2: v(2) = 12 mod 271 = 12
@@ -645,29 +661,26 @@ The mapped value v(t) corresponding to each cyclic step t is determined in O(1) 
 The calculated value v(t) is sequentially matched to grid coordinates (x, y) along the spatial cycle trajectory.
 
 * Grid Range: Uses 270 cells within the integer coordinates (x, y) ∈ [-9, 9] × [-9, 9], excluding the origin (0,0) and unused empty cells
-
 * Spatial Continuity: During the index transition t → t+1, the coordinate (x, y) moves continuously along a topologically symmetric path
 
 #### Verification and Data Validation Conditions
 
 The generated total sequence satisfies the **verification condition 504**, which is the complement symmetry condition presented in the original text.
 
-* '''Origin-Symmetric Complement Relation''':
-: v(x, y) + v(-x, -y) = 271
-* '''Establishment of Verification Constant''': Preserves the regional sum verification value of **504** by combining the symmetric pair sum of 271 with the multiplier 6 and an offset.
+* **Origin-Symmetric Complement Relation**:
 
-{| class="wikitable" style="text-align: center;"
-|-
-! Index (t) !! Generation Formula !! Mapped Value (v) !! Remarks
-|-
-| 1 || (6 × 1) mod 271 || 6 || Initial generated value
-|-
-| 2 || (6 × 2) mod 271 || 12 || Calculation of multiples of 6
-|-
-| … || … || … || 1:1 bijective mapping via cyclic group ℤ₂₇₁ˣ generation
-|-
-| 270 || (6 × 270) mod 271 || 265 || Final mapped value
-|}
+  ```
+  v(x, y) + v(-x, -y) = 271
+  ```
+
+* **Establishment of Verification Constant**: Preserves the regional sum verification value of **504** by combining the symmetric pair sum of 271 with the multiplier 6 and an offset.
+
+| Index (t) | Generation Formula | Mapped Value (v) | Remarks |
+| ---: | :--- | ---: | :--- |
+| 1 | (6 × 1) mod 271 | 6 | Initial generated value |
+| 2 | (6 × 2) mod 271 | 12 | Calculation of multiples of 6 |
+| … | … | … | 1:1 bijective mapping via cyclic group ℤ₂₇₁ˣ generation |
+| 270 | (6 × 270) mod 271 | 265 | Final mapped value |
 
 ---
 
