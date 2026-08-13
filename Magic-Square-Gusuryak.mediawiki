@@ -633,7 +633,21 @@ This grid has point symmetry and remains unchanged under a 180-degree rotation.
 
 
 === Baekja Saengseong Gyosudo (百子生成交數圖) ===
-This grid design employs reflection symmetry.
+This is an order-ten '''50-orthogonal Latin-square pair''', whose cells are ordered pairs <code>(a,b)</code>. Its superposition contains 50 ordered pairs, each occurring twice; it is not a magic square. The pairs must not be collapsed into decimal integers or numerically corrected to force line sums of 505.
+
+==== Correct transcription ====
+<pre>(0,10) (1,9) (2,8) (3,7) (4,6) (5,5) (6,4) (7,3) (8,2) (9,1)
+(1,6) (2,0) (3,9) (4,8) (0,7) (9,4) (5,3) (6,2) (7,1) (8,5)
+(2,7) (3,6) (4,0) (0,9) (1,8) (8,3) (9,2) (5,1) (6,5) (7,4)
+(3,8) (4,7) (0,6) (0,10) (2,9) (7,2) (8,1) (9,5) (5,4) (6,3)
+(5,9) (0,8) (1,7) (2,6) (3,0) (6,1) (7,5) (8,4) (9,3) (5,2)
+(4,2) (9,3) (8,4) (7,5) (6,1) (3,0) (2,6) (1,7) (0,8) (4,9)
+(6,3) (5,4) (9,5) (8,1) (7,2) (2,9) (0,10) (0,6) (4,7) (3,8)
+(7,4) (6,5) (5,1) (9,2) (8,3) (1,8) (0,9) (4,0) (3,6) (2,7)
+(8,5) (7,1) (6,2) (5,3) (9,4) (0,7) (4,8) (3,9) (2,0) (1,6)
+(9,1) (8,2) (7,3) (6,4) (5,5) (4,6) (3,7) (2,8) (1,9) (0,10)</pre>
+
+''The decimal tables and “corrected version” below are retained only as a record of an earlier mistaken interpretation; they must not be used for transcription or analysis.''
 
 ==== Original ====
 {| class="wikitable" style="text-align: center; margin: 1em auto;"
@@ -659,7 +673,7 @@ This grid design employs reflection symmetry.
 | 91 || 82 || 73 || 64 || 55 || 46 || 37 || 28 || 19 || 10
 |}
 
-==== Corrected version ====
+==== Superseded numerical correction ====
 {| class="wikitable" style="text-align: center; margin: 1em auto;"
 |-
 | 10 || 19 || 28 || 37 || 46 || 55 || 64 || 73 || 82 || 91
@@ -683,7 +697,7 @@ This grid design employs reflection symmetry.
 | 91 || 82 || 73 || 64 || 55 || 46 || 37 || 28 || 19 || 10
 |}
 
-==== Corrections ====
+==== Superseded correction log ====
 {| class="wikitable" style="text-align: center; margin: 1em auto;"
 ! Coordinate (row, column) !! Original value !! Corrected value !! Numerical change
 |-
