@@ -419,9 +419,9 @@ This is a 10×10 magic square in which every row, column, and main diagonal sums
 |-
 | 97 || 84 || 77 || 64 || 57 || 44 || 37 || 24 || 17 || 4
 |-
-| 5 || 86 || 75 || 66 || 55 || 46 || 35 || 26 || 15 || 96
+| 5 || 16 || 25 || 36 || 45 || 56 || 65 || 76 || 85 || 96
 |-
-| 95 || 16 || 25 || 36 || 45 || 56 || 65 || 76 || 85 || 6
+| 95 || 86 || 75 || 66 || 55 || 46 || 35 || 26 || 15 || 6
 |-
 | 14 || 7 || 34 || 27 || 54 || 47 || 74 || 67 || 94 || 87
 |-
@@ -454,6 +454,79 @@ This is a 10×10 magic square in which every row, column, and main diagonal sums
 | 12 || 9 || 32 || 29 || 52 || 49 || 72 || 69 || 92 || 89
 |-
 | 91 || 90 || 71 || 70 || 51 || 50 || 31 || 30 || 11 || 10
+|}
+
+==== Corrections ====
+{| class="wikitable" style="text-align: center; margin: 1em auto;"
+! Coordinate (row, column) !! Original value !! Corrected value !! Numerical change
+|-
+| (row 5, column 1) || 5 || 96 || <nowiki>+91</nowiki>
+|-
+| (row 5, column 2) || 16 || 86 || <nowiki>+70</nowiki>
+|-
+| (row 5, column 3) || 25 || 75 || <nowiki>+50</nowiki>
+|-
+| (row 5, column 8) || 76 || 26 || <nowiki>-50</nowiki>
+|-
+| (row 5, column 9) || 85 || 15 || <nowiki>-70</nowiki>
+|-
+| (row 5, column 10) || 96 || 95 || <nowiki>-1</nowiki>
+|-
+| (row 6, column 1) || 95 || 6 || <nowiki>-89</nowiki>
+|-
+| (row 6, column 2) || 86 || 16 || <nowiki>-70</nowiki>
+|-
+| (row 6, column 3) || 75 || 25 || <nowiki>-50</nowiki>
+|-
+| (row 6, column 8) || 26 || 76 || <nowiki>+50</nowiki>
+|-
+| (row 6, column 9) || 15 || 85 || <nowiki>+70</nowiki>
+|-
+| (row 6, column 10) || 6 || 5 || <nowiki>-1</nowiki>
+|-
+| (row 7, column 1) || 14 || 87 || <nowiki>+73</nowiki>
+|-
+| (row 7, column 10) || 87 || 14 || <nowiki>-73</nowiki>
+|-
+| (row 8, column 1) || 88 || 13 || <nowiki>-75</nowiki>
+|-
+| (row 8, column 10) || 13 || 88 || <nowiki>+75</nowiki>
+|}
+
+==== Corrected version (Hong Jeong-ha) ====
+
+{| class="wikitable" style="text-align: center; margin: 1em auto;"
+|-
+| 99 || 82 || 79 || 62 || 59 || 42 || 39 || 22 || 19 || 2
+|-
+| 1 || 20 || 21 || 40 || 41 || 60 || 61 || 80 || 81 || 100
+|-
+| 3 || 18 || 23 || 38 || 43 || 58 || 63 || 78 || 83 || 98
+|-
+| 97 || 84 || 77 || 64 || 57 || 44 || 37 || 24 || 17 || 4
+|-
+| 5 || 16 || 25 || 36 || 45 || 56 || 65 || 76 || 85 || 96
+|-
+| 95 || 86 || 75 || 66 || 55 || 46 || 35 || 26 || 15 || 6
+|-
+| 14 || 7 || 34 || 27 || 54 || 47 || 74 || 67 || 94 || 87
+|-
+| 88 || 93 || 68 || 73 || 48 || 53 || 28 || 33 || 8 || 13
+|-
+| 91 || 90 || 71 || 70 || 51 || 50 || 31 || 30 || 11 || 10
+|-
+| 12 || 9 || 32 || 29 || 52 || 49 || 72 || 69 || 92 || 89
+|}
+
+In this corrected version, each row has adjacent pairs summing to one of 21, 61, 101, 141, or 181; and each column has adjacent pairs summing to one of 99, 100, 102, or 103.
+
+==== Corrections ====
+{| class="wikitable" style="text-align: center; margin: 1em auto;"
+! Operation performed
+|-
+| Rows 1 and 2 swapped
+|-
+| Rows 9 and 10 swapped
 |}
 
 === Baekja Eumyang Chakjongdo (百子陰陽錯綜圖) ===
