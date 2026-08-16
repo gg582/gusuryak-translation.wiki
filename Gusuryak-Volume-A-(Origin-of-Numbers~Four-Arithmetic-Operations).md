@@ -976,9 +976,9 @@ If you connect the trajectory traced by the end of a balance beam when it is rot
 As Master Shao (Shao Kangjie) said, the claim that computation began from the square, the circle, the flat, and the straight is a persuasive interpretation, considering that Western mathematics likewise begins with Euclidean geometry and extends into non-Euclidean geometry. Therefore, that the foundation of numbers lies in knowing the horizontal and the vertical so as to know high and low coordinates, and in knowing the angular and the round so as to measure them, is in effect a principle that explains a considerable part of Western geometry — from Euclid's Elements, through the Cartesian coordinate system and calculus, all the way to non-Euclidean geometry.
 
 
-### General Discourse on the Four Operations (總論四法)
+### Unified Theory of the Four Operations (統論四法)
 
-General discourse on the four operations: an overview of the four computational methods (the four arithmetic operations)
+Unified theory of the four operations: an integrated theory of the four computational methods (the four arithmetic operations)
 
 有四法加減乘除是已加減二法俗云行筭加者
 
