@@ -70,10 +70,11 @@ For example, when the integers 1–20 are partitioned by this scheme, each group
 ![Diagram Using Five Heavenly Numbers](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/graphs/english/02-gakdeuk-series/ojagakdeuk-five-each-gets/mod5_residue_diagram.svg)
 
 * **Numbers used**: Twenty-one numbers selected from the range 1–24, with 3, 10, and 22 omitted. Their total is 265.
-* **Structure and arrangement**: A vertically convergent structure extending from the upper vertex 19 to the lower vertex 2. It contains a central vertical axis, 19–6–20–5–17–2, and a central horizontal band containing 1, 5, 14, 15, 18, 21, and 23.
+* **Structure and arrangement**: A vertically convergent structure extending from the upper vertex 19 to the lower vertex 2. Its central vertical axis, 19–6–20–5–24–17–2, crosses the central horizontal band 21–23–1–5–15–14–18 at the center 5.
 * **Mathematical properties**:
 
   * The diagram contains no connecting edges. Nevertheless, the sums of the numbers in the left and right regions are both exactly **86**, producing perfect bilateral numerical balance.
+  * The four palaces (five numbers each) above, left of, right of and below the center 5 all sum to **65** (4 × 65 + 5 = 265): the same petal (cross-palace) structure as the revised layout below.
   * Restoring the omitted numbers 3, 10, and 22 and adding 25 produces a complete 5×5 arithmetic arrangement. The sums of the five modulo-5 classes then become 55, 60, 65, 70, and 75.
 
 #### Spatial Sums by Horizontal Layer
@@ -81,9 +82,39 @@ For example, when the integers 1–20 are partitioned by this scheme, each group
 | Layer or y-coordinate band | Elements                 | Sum |
 | -------------------------- | ------------------------ | --: |
 | Upper vertex               | 19                       |  19 |
-| Upper connecting band      | 6, 20                    |  26 |
-| Central horizontal band    | 1, 5, 14, 15, 18, 21, 23 | 128 |
-| Lower connecting band      | 24, 17, 12, 13, 9, 8, 7  |  90 |
+| Upper connecting band      | 12, 8, 6                 |  26 |
+| Central horizontal band    | 4, 20, 7, 21, 23, 1, 5, 15, 14, 18 | 128 |
+| Lower connecting band      | 16, 24, 11, 9, 17, 13    |  90 |
+
+#### Revised Layout (1–21) and Petal Point Symmetry
+
+A second solution using every number from 1 to 21 appears in the *Gusuryak*, with the note: "Yang Hui's way of taking numbers skips numbers and cannot serve as a rule; therefore it is now revised like this. Removing the 15 of the center palace, the outer palaces together give 216, answering to the tally of Qian (乾之策); each palace gets 54, the number of six-nines (六九). Making 21 numbers serve as 25 is as before." (The transcription reads `無宮` and `二十二子`; since all four palaces really sum to 54 and the diagram uses 21 numbers, these are read as `每宮` and `二十一子`.)
+
+| Palace | Elements | Sum |
+| --- | --- | ---: |
+| Upper | 12, 17, 18, 5, 2 | 54 |
+| Lower | 16, 21, 10, 1, 6 | 54 |
+| Left | 7, 13, 11, 3, 20 | 54 |
+| Right | 8, 14, 19, 4, 9 | 54 |
+| Center | 15 (excluded) | — |
+
+![Petal point symmetry](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/graphs/english/02-gakdeuk-series/ojagakdeuk-five-each-gets/09_flower_point_symmetry_2.png)
+
+Since every palace sums to 54, opposite palaces (upper↔lower, left↔right) are point-symmetric about 15, and the pattern of partial sums is unchanged by a 90° rotation: a four-petal flower. The upper and lower palaces add a finer point symmetry: tip + middle 12 + 5 = 16 + 1 = 17, and wings + inner 17 + 18 + 2 = 21 + 10 + 6 = 37.
+
+#### Symmetry Comparison: Original (Layout 1) vs Revised (Layout 2)
+
+![Symmetry comparison](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/graphs/english/02-gakdeuk-series/ojagakdeuk-five-each-gets/10_symmetry_comparison.png)
+
+| Property | Layout 1 (21 of 1–24) | Layout 2 (1–21) |
+| --- | --- | --- |
+| Center | 5 | 15 |
+| Palace (petal) sums | 65, 65, 65, 65 | 54, 54, 54, 54 |
+| Petal point symmetry | 4 × 65 + 5 = 265 | 4 × 54 + 15 = 231 |
+| Left-right mirror | L 86 = R 86 | L 81 ≠ R 93 |
+| Numbers used | skips 3, 10, 22 | 1–21 consecutive |
+
+Both layouts share the petal point symmetry under the same slot partition. The original also has mirror balance, but it skips numbers and its palace sum 65 carries no special meaning; the revision gives up mirror balance in exchange for using 1–21 without gaps and hitting the source text's 54 (six-nines) and 216 (Qian tally) exactly.
 | Lower vertex               | 2                        |   2 |
 
 ### Diagram Using Five Standard Numbers
@@ -281,9 +312,9 @@ For example, when the integers 1–20 are partitioned by this scheme, each group
 
 | Palace position | Eight component numbers       | Sum |
 | --------------- | ----------------------------- | --: |
-| Upper palace    | 39, 2, 34, 24, 12, 29, 19, 37 | 164 |
+| Upper palace    | 39, 2, 34, 24, 12, 27, 19, 7  | 164 |
 | Left palace     | 3, 8, 13, 18, 23, 28, 33, 38  | 164 |
-| Central palace  | 5, 15, 25, 35, 30, 21, 31, 36 | 164 |
+| Central palace  | 5, 15, 10, 16, 30, 21, 31, 36 | 164 |
 | Right palace    | 4, 29, 14, 9, 22, 37, 17, 32  | 164 |
 | Lower palace    | 1, 25, 26, 20, 11, 35, 6, 40  | 164 |
 
@@ -389,7 +420,7 @@ Following this explanation, the characteristics of the Huchekyonggudo change to 
 
   * The sum of the four corner values is exactly **92 in every palace**, giving the diagram a strong positional invariant.
 
-  * The sums of the four edge-midpoint values form the arithmetic progression 90, 91, 92, 93, and 94 across the upper, lower, left, right, and central palaces. Correspondingly, the center values are the five consecutive integers 21, 22, 23, 24, and 25.
+  * The sums of the four edge-midpoint values form the progression 90, 91, 92, 93, 94 across the left, right, central, lower, and upper palaces, while in the same order the center values decrease 25, 24, 23, 22, 21 (edge-midpoint sum + center = 115).
 
 #### Detailed Arrangement of the Five Palaces
 
@@ -403,7 +434,7 @@ Following this explanation, the characteristics of the Huchekyonggudo change to 
 
 ### Diagram Using Nine Upper Images
 
-### 象上用九圖
+### 重象用九圖
 
 ![Diagram Using Nine Upper Images](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/graphs/english/05-extra-five/jungsang-yong-gudo/01_original_graph.png)
 

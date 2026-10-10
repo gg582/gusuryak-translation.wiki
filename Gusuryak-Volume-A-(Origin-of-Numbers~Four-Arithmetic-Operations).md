@@ -122,7 +122,7 @@ Transforming and arranging (化裁, hwajae) them, the five cells each obtain the
  6 + 5 = 11
 ```
 
-*This part calls for interpretation. In the Gusuryak, the four arithmetic operations are written as ga, gam, seung, je (加減承除: add, subtract, multiply/pair, divide), and there is a convention by which a grand total is written as jeok (積) and a partial sum as gakdeuk (各得). Here, however, the text says only "transform and arrange" (化裁) and merely lists the numbers. This admits of several interpretations. One interpretation: when writing 11 — the sum of 10, the first number in the decimal system that gains an extra digit, and 1, the smallest natural number in the decimal system — its foundation is that there is one unit in the tens place and one unit in the ones place, so the two places are set side by side. From this viewpoint, one cannot rule out an approach in which, even when 4 and 7 are added in this way, a 10 is completed to form the numbers of the River Map, while a 1 remains to make 11, so that the two digits come to occupy separate places. A second interpretation is a literary one, reading it as a philosophical symbol of Heaven and Earth meeting. A third interpretation is that it is simply a quotation with no particular meaning. The first interpretation reads naturally in the context of the Gusuryak before and after this passage, but the evidence for it is thin. The second interpretation is the most traditional, yet this is a mathematical treatise, not a philosophical one. The third interpretation is unlikely, given the publishing economics of an era when woodblock printing was expensive. The author's intent cannot be settled, and attempting to reconstruct the thinking of a scholar long gone from this world is liable to be inaccurate. Personally, I strongly advocate the first interpretation, but please judge for yourself after looking at the original text and the context that follows.*
+*This part calls for interpretation. In the Gusuryak, the four arithmetic operations are written as ga, gam, seung, je (加減乘除: add, subtract, multiply/pair, divide), and there is a convention by which a grand total is written as jeok (積) and a partial sum as gakdeuk (各得). Here, however, the text says only "transform and arrange" (化裁) and merely lists the numbers. This admits of several interpretations. One interpretation: when writing 11 — the sum of 10, the first number in the decimal system that gains an extra digit, and 1, the smallest natural number in the decimal system — its foundation is that there is one unit in the tens place and one unit in the ones place, so the two places are set side by side. From this viewpoint, one cannot rule out an approach in which, even when 4 and 7 are added in this way, a 10 is completed to form the numbers of the River Map, while a 1 remains to make 11, so that the two digits come to occupy separate places. A second interpretation is a literary one, reading it as a philosophical symbol of Heaven and Earth meeting. A third interpretation is that it is simply a quotation with no particular meaning. The first interpretation reads naturally in the context of the Gusuryak before and after this passage, but the evidence for it is thin. The second interpretation is the most traditional, yet this is a mathematical treatise, not a philosophical one. The third interpretation is unlikely, given the publishing economics of an era when woodblock printing was expensive. The author's intent cannot be settled, and attempting to reconstruct the thinking of a scholar long gone from this world is liable to be inaccurate. Personally, I strongly advocate the first interpretation, but please judge for yourself after looking at the original text and the context that follows.*
 
 
 Judging from the calculation that follows, the character 併 here most likely means pairing the numbers at the two ends together and summing them.
@@ -171,7 +171,7 @@ Since there are two complementary pairs of 10, the sum of the four corners is na
 
 
 
-易大傳曰天一地二天三地四天五地六天七天八天九地十
+易大傳曰天一地二天三地四天五地六天七地八天九地十
 The Great Commentary (大傳) of the I Ching (易) says:
 Heaven is 1, Earth is 2,
 Heaven is 3, Earth is 4,
@@ -236,7 +236,7 @@ Mᵢ = M / mᵢ
 
 zᵢ ≡ Mᵢ⁻¹ (mod mᵢ)
 
-Here, Mᵢ is called the "linked base number" (連基數, yeongisu) in East Asian mathematics.
+In East Asian mathematics (Qin Jiushao's Dayan method), M is called the "expansion mother" (衍母, yeonmo), Mᵢ the "expansion number" (衍數, yeonsu), and zᵢ the "multiplying rate" (乘率, seungnyul).
 
 One applies the Dayan search-for-one method (大衍求一術, Daeyeon gu'il-sul).
 
@@ -260,7 +260,7 @@ def crt(r_list, m_list):
 ```
 
 It stands to reason that crt([2,3,2],[3,5,7]) yields 23.
-子曰易有太極是生兩儀兩生象又曰蔘天兩地而倚數按太極者一也
+子曰易有太極是生兩儀兩生象又曰參天兩地而倚數按太極者一也
 一生二也二生三參兩而數立矣
 
 Confucius said: "In the I Ching there is the Supreme Ultimate (太極, taegeuk); it gives birth to the Two Modes (兩儀, yang'i), and the Two Modes give birth to the Four Images."
@@ -346,7 +346,7 @@ the Chinese mu (畝) rule takes 240 bo as 1 mu, while the li (里) rule takes 36
 In our country's custom of land measurement, 10,000 square chi are taken as 1 gyeol (結), 100 square chi as 1 bu (負), 10 square chi as 1 sok (束), and 1 square chi as 1 pa (把); the field chi (田尺) appears in the "Gyeongguk Daejeon" (大典).
 
 量起於圭六粒之粟十圭為撮十撮為抄十抄為勺十勺為合
-Volume (量) begins with the gyu (圭), which is the amount of six grains of foxtail millet (粟). Ten gyu make 1 chwal (撮), 10 chwal make 1 cho (鈔), 10 cho make 1 jak (勺), and 10 jak make 1 hap (合).
+Volume (量) begins with the gyu (圭), which is the amount of six grains of foxtail millet (粟). Ten gyu make 1 chwal (撮), 10 chwal make 1 cho (抄), 10 cho make 1 jak (勺), and 10 jak make 1 hap (合).
 
 黄鍾之實千二百黍實其龠両龠為合十合為升十升為斗十斗為斛又謂之石
 The actual capacity of the Yellow Bell pipe is such that 1,200 grains of millet (黍) fill its one yak (龠); two yak make 1 hap (合), 10 hap make 1 seung (升), 10 seung make 1 du (斗), and 10 du make 1 gok (斛), which is also called a seok (石).
@@ -361,13 +361,13 @@ The balance (權衡) begins with a millet grain (黍) the size of one grain of f
 One thousand millet grains make 1 ryu (絫),
 
 十絫為銖
-and ten ryu make 1 ju (銖),
+and ten ryu make 1 su (銖),
 
 八銖為錙
-while eight ju make 1 ji (錙).
+while eight su make 1 chi (錙).
 
 六銖為分
-Six ju make 1 bun (分),
+Six su make 1 bun (分),
 
 四分為両
 and four bun make 1 ryang (兩).
@@ -376,7 +376,7 @@ and four bun make 1 ryang (兩).
 The substance of the Yellow Bell (黃鍾) pipe is 1,200 millet grains,
 
 其重十二銖
-and its weight is 12 ju.
+and its weight is 12 su.
 
 両之為両
 Doubling this makes 1 ryang.
@@ -385,7 +385,7 @@ Doubling this makes 1 ryang.
 Sixteen ryang make 1 geun (斤),
 
 即三百八十四銖
-that is, 384 ju.
+that is, 384 su.
 
 三十斤為鈞
 Thirty geun make 1 gyun (鈞),
@@ -394,7 +394,7 @@ Thirty geun make 1 gyun (鈞),
 and four gyun make 1 seok (石).
 
 後世両下有錢分整里毫不用銖絫
-In later ages, below the ryang (兩) there are the jeon (錢), bun (分), ri (釐), and ho (毫), so the ju (銖) and ryu (絫) are not used.
+In later ages, below the ryang (兩) there are the jeon (錢), bun (分), ri (釐), and ho (毫), so the su (銖) and ryu (絫) are not used.
 
 十五斤為一穪
 Fifteen geun are called 1 ching (稱),
@@ -403,7 +403,7 @@ Fifteen geun are called 1 ching (稱),
 and 200 geun are called 1 in (引).
 
 錢鈔千文為母貟
-One thousand mun (文) of paper money and copper coins gathered together are called 1 won (圓),
+For paper money and copper coins, one thousand mun (文) make 1 gwan (貫),
 
 五貫為錠
 and five gwan (貫) are called 1 jeong (錠).
@@ -439,10 +439,10 @@ The sovereign becomes the master of the complete number (成數).
 One, ten, hundred, thousand, and ten thousand are called the regular numbers (正數),
 
 億延京域科穰溝澗正載是謂大數
-and eok (億), ja (延), gyeong (京), hae (域), seo (科), yang (穰), gu (溝), gan (澗), jeong (正), and jae (載) are called the great numbers (大數),
+and eok (億), jo (兆/延), gyeong (京), hae (垓/域), ja (秭/科), yang (穰), gu (溝), gan (澗), jeong (正), and jae (載) are called the great numbers (大數),
 
 分啓厘毫絲忽㣲纎沙塵竢側漠是謂小數
-while bun (分), rim (厘), ho (毫), sa (絲), hol (忽), mi (微), seom (纖), sa (沙), jin (塵), ae (埃), byeong (渺), and mak (漠) are called the small numbers (小數).
+while bun (分), ri (厘), ho (毫), sa (絲), hol (忽), mi (微), seom (纖), sa (沙), jin (塵), ae (埃), myo (渺), and mak (漠) are called the small numbers (小數).
 
 大數之上推之至於無極
 Extending upward from the great numbers, one reaches the limitless (無極),
@@ -451,7 +451,7 @@ Extending upward from the great numbers, one reaches the limitless (無極),
 and extending downward from the small numbers, one enters the incomparable (無倫).
 
 此聖人所謂語大莫能載語小莫䏻志者毁
-This is what the sage meant when he said, "Speaking of the great, nothing can contain it; speaking of the small, nothing can record it."
+This is what the sage meant when he said, "Speak of the great, and nothing in the world can contain it; speak of the small, and nothing in the world can split it" (Doctrine of the Mean).
 
 ## Commentary
 
@@ -507,7 +507,7 @@ However, in things like the calendar for knowing the heavens, it is sometimes wr
 
 By the same principle, names are given in units of 10 for length, grain, and so on, but 5, 6, 8, and others are sometimes mixed in depending on the system of weights and measures.
 Typically, even the units hap, doe, mal, and seom used in markets differ by region.
-In some regions, 10 hap make 1 doe, 15 doe make 1 mal, and 10 mal make 1 seom; they do not always follow the formula.
+In some regions, 10 hap make 1 doe, 10 doe make 1 mal, and 15 mal make 1 seom; they do not always follow the formula.
 
 This shows that in measuring numbers, the units and their usage matter.
 
@@ -558,13 +558,13 @@ Now let us work out the ratios between the values.
 | chi:sim       | 1:8   |
 | chi:jang      | 1:10  |
 | sim:pil (24 chi) | 1:3 |
-| sim:pil (30 chi) | 4:15 |
+| sim:pil (32 chi) | 1:4 |
 | sim:pil (40 chi) | 1:5  |
 | sim:pil (35 chi) | 8:35 |
 
-One can see how complex the system is. First, because the standard of the Yellow Bell chi is fixed by weighing the millet of a particular year, if the standard chi made of bronze wears away and is lost, it cannot be recovered. Second, if sim:pil were made 1:8:24, the ratios would be easy to compute as composites of 1:8 and 1:3, but most were arranged and adjusted with international concerns in mind, so the values are very messy. Third, if the weight of millet changes greatly due to climate change, past administrative records become badly distorted, causing difficulty in calculating national income, economic indices, and the like. When this happens, the disaster of having to excavate a standard chi from hundreds of years ago arises.
+One can see how complex the system is. First, because the standard of the Yellow Bell chi is fixed by weighing the millet of a particular year, if the standard chi made of bronze wears away and is lost, it cannot be recovered. Second, if chi:sim:pil were made 1:8:24, the ratios would be easy to compute as composites of 1:8 and 1:3, but most were arranged and adjusted with international concerns in mind, so the values are very messy. Third, if the weight of millet changes greatly due to climate change, past administrative records become badly distorted, causing difficulty in calculating national income, economic indices, and the like. When this happens, the disaster of having to excavate a standard chi from hundreds of years ago arises.
 
-This is why the SI system was created and came to be used internationally. The SI system established in France can easily be restored even if the standard prototypes disappear.
+This is why the SI system was created and came to be used internationally. The SI system, descended from the French metric system, can easily be restored even if the standard prototypes disappear.
 
 ### Dimension
 
@@ -598,25 +598,25 @@ Small numbers (小數) borrow the scattered numbers (散數, dispersed/small-uni
 Borrowing ordinary numbers (凡數) to record the places applies to volume (量) and weight (衡).
 
 六㣲十纎為微九毫
-6 mi (微): ten seom (纖) make one mi (微); this is 9 ho (毫).
+6 is in the mi (微) place; ten seom (纖) make one mi. (Example column: 9 ho (毫))
 
 三忽十㣲為忽八整
-3 hol (忽): ten mi (微) make one hol (忽); this is 8 jeong (整).
+3 is in the hol (忽) place; ten mi make one hol. (Example column: 8 ri, reading 整 as 釐)
 
 五絲十忽為絲七分
-5 sa (絲): ten hol (忽) make one sa (絲); this is 7 bun (分).
+5 is in the sa (絲) place; ten hol make one sa. (Example column: 7 bun (分))
 
 九毫十絲為毫六寸
-9 ho (毫): ten sa (絲) make one ho (毫); this is 6 chon (寸).
+9 is in the ho (毫) place; ten sa make one ho. (Example column: 6 chon (寸))
 
 四釐十毫為釐五尺
-4 ri (釐): ten ho (毫) make one ri (釐); this is 5 chi (尺).
+4 is in the ri (釐) place; ten ho make one ri. (Example column: 5 chi (尺))
 
 二分十一為文分
-2 bun (分): ten ri make one bun (分); this is the place of munbun (文分).
+2 is in the bun (分) place; ten ri make one bun.
 
 釐為分四十
-That the ri (釐) becomes the bun (分) corresponds to the 40 place.
+(Example column: 40)
 
 一右即單數下細分之
 The above (右) is the finer subdivision below the single-unit numbers (單數).
@@ -631,87 +631,91 @@ The above is like the chon (寸) and bun (分) below the chi (尺), or the seung
 The places are recorded with whole numbers (正數).
 
 借經世萬物之數一萬
-Borrowing the "number of the myriad things" from the Jingse (經世), 10,000.
+Borrowing the "number of the myriad things" from the Huangji Jingshi (皇極經世), the places are recorded.
 
 六即單位斛量斗下為小數
-6 is the unit place; for grain measures by the hu (斛), the places below the du (斗) become small numbers.
+6 is in the unit place; for grain volume (斛量), the places below the du (斗) become small numbers.
 
 七十一勺
-71 jak (勺).
+7 is in the tens place. (Example column: 1 jak (勺))
 
 五百六合
-506 hap (合).
+5 is in the hundreds place. (Example column: 6 hap (合))
 
 六千二升
-6,002 seung (升).
+6 is in the thousands place. (Example column: 2 seung (升))
 
 一萬七斗
-10,007 du (斗).
+1 is in the ten-thousands (萬) place. (Example column: 7 du (斗))
 
 八十即十萬位五石
-80, that is, 5 seok (石) at the hundred-thousands place.
+8 is at 'ten', that is, the hundred-thousands place. (Example column: 5 seok (石))
 
 九百即百萬位三十
-900, that is, 30 at the millions place.
+9 is at 'hundred', that is, the millions place. (Example column: 30 seok)
 
 八千即千萬位八百
-8,000, that is, 800 at the ten-millions place.
+8 is at 'thousand', that is, the ten-millions place. (Example column: 800 seok)
 
 二萬即萬萬位四千
 是為億數
-20,000, that is, 4,000 at the wanwan (萬萬, myriad-myriad) place.
+2 is at 'myriad', that is, the wanwan (萬萬, myriad-myriad) place. (Example column: 4,000 seok)
 This is a number of the eok order (億數).
+
+*Reading the place digits from the top gives 289,816,576, the "number of the myriad things" of the Huangji Jingshi (17,024²); the example column reads 4,835 seok 7 du 2 seung 6 hap 1 jak.*
 
 大數
 Large Numbers (大數)
 
 借經世元㑹之數紀位九萬
-Borrowing the numbers of the Jingse Yuanhui (經世元㑹), the places are recorded with 90,000.
+Borrowing the Yuanhui (元會) numbers of the Huangji Jingshi, the places are recorded.
 
 六億權𢖍錢下為小數
-600 million; in the weight units (權衡), the places below the jeon (錢, mace) become small numbers.
+6 is in the eok (億) place; in weights (權衡), the places below the jeon (錢, mace) become small numbers.
 
 五十即十億位一毫
-50, that is, 1 ho (毫) at the ten-eok (billions) place.
+5 is at 'ten', that is, the ten-eok place. (Example column: 1 ho (毫))
 
 四百即百億位二釐
-400, that is, 2 ri (釐) at the hundred-eok (ten-billions) place.
+4 is at 'hundred', that is, the hundred-eok place. (Example column: 2 ri (釐))
 
 七千即千億位三分
-7,000, that is, 3 bun (分) at the thousand-eok (hundred-billions) place.
+7 is at 'thousand', that is, the thousand-eok place. (Example column: 3 bun (分))
 
 ○萬即萬億位四錢
-10,000, that is, 4 jeon (錢) at the wan-eok (trillions) place.
+○ (zero) is at 'myriad', that is, the wan-eok place. (Example column: 4 jeon (錢))
 
 九十即十萬億位五两
-90, that is, 5 ryang (兩, tael) at the ten-wan-eok place.
+9 is at 'ten', that is, the ten-wan-eok place. (Example column: 5 ryang (兩, tael))
 
 九百即百萬億位六十
-900, that is, 60 at the hundred-wan-eok place.
+9 is at 'hundred', that is, the hundred-wan-eok place. (Example column: 60 ryang)
 
 ○即千萬億位七百
-—, that is, 700 at the thousand-wan-eok place.
+○ (zero) is in the thousand-wan-eok place. (Example column: 700 ryang)
 
 一兆即萬萬億位 是為兆數八千
-1 jo (兆), that is, the wanwan-eok (萬萬億) place; this is a number of the jo order, with 8,000.
-*In the modern Korean number-naming system, 1 jo is $10^{12}$.*
+1 is at jo (兆), that is, the wanwan-eok (萬萬億) place; this is a number of the jo order. (Example column: 8,000 ryang)
+*In the middle series (中數) adopted here, 1 jo is wanwan-eok, i.e. $10^{16}$, unlike the modern Korean 1 jo ($10^{12}$).*
 
 一十即十兆位九萬
-10, that is, 90,000 at the tens-of-jo place.
+1 is at 'ten', that is, the tens-of-jo place. (Example column: 90,000 ryang)
 
 二百即百兆位斤下帶两者用斤
-200, that is, the hundreds-of-jo place; amounts that carry ryang (兩) attached below the geun (斤, catty) use the geun as the unit.
+2 is at 'hundred', that is, the hundreds-of-jo place; amounts that carry ryang (兩) attached below the geun (斤, catty) use the geun as the unit.
 
 八千即千兆位下留两法詳見
 筭書
-8,000, that is, the thousands-of-jo place. The method of keeping the ryang below is set out in detail in
+8 is at 'thousand', that is, the thousands-of-jo place. The method of keeping the ryang below is set out in detail in
 books of computation (筭書).
 
 二萬即萬兆位
-20,000, that is, the ten-thousands-of-jo place.
+2 is at 'myriad', that is, the ten-thousands-of-jo place.
 
-大數有三等如言千萬曰億十億曰兆十兆曰亰此丁數也如言萬萬曰億萬萬億曰垂萬萬兆曰京此中數也如言萬萬曰億億億曰兆兆兆曰京此上數也
-Large numbers have three grades. To call ten million eok (億), ten eok jo (兆), and ten jo gyeong (京) is the lower series (下數). To call wanwan (萬萬) eok, wanwan-eok jo, and wanwan-jo gyeong is the middle series (中數). To call wanwan eok, eok-eok jo, and jo-jo gyeong is the upper series (上數).
+*Reading the place digits from the top gives 2·8·2·1·1·0·9·9·0·7·4·5·6, i.e. 28,211 jo 990 wan 7,456 eok; the weight example column reads 98,765 ryang 4 jeon 3 bun 2 ri 1 ho.*
+
+大數有三等如言十萬曰億十億曰兆十兆曰亰此下數也如言萬萬曰億萬萬億曰垂萬萬兆曰京此中數也如言萬萬曰億億億曰兆兆兆曰京此上數也
+Large numbers have three grades. To call a hundred thousand eok (億), ten eok jo (兆), and ten jo gyeong (京) is the lower series (下數). To call wanwan (萬萬) eok, wanwan-eok jo, and wanwan-jo gyeong is the middle series (中數). To call wanwan eok, eok-eok jo, and jo-jo gyeong is the upper series (上數).
 
 下數淺短計有未周上數宏廓用無所適故今以中數紀位
 The lower series is shallow and short, so that it falls short of what reckoning requires; the upper series is vast and boundless, so that it suits no practical use. Therefore we now record the places using the middle series.
@@ -732,15 +736,15 @@ The arithmetic value used in the Jeong-pyeon (正編) section of the Gusuryak, 1
 
 | Chinese passage | Interpretation and conversion | Meaning of the place | Number placement and example |
 | --- | --- | --- | --- |
-| 六即單位 斛量斗下為小數 | 6 du (units below the du are small numbers) | unit place ($10^0$) | 6 du (reference unit) |
-| 七十一勺 | 71 jak | small-number places 1–2 ($10^{-2}\sim 10^{-1}$) | 0.71 du |
-| 五百六合 | 506 hap | small-number places 3–5 ($10^{-5}\sim 10^{-3}$) | 0.0506 du |
-| 六千二升 | 6,002 seung | small-number places 6–9 ($10^{-9}\sim 10^{-6}$) | 0.6002 du |
-| 一萬七斗 | 10,007 du | whole-number places $10^1 \sim 10^4$ | 10,007 du |
+| 六即單位 斛量斗下為小數 | the unit place is 6 (for grain volume, units below the du are small numbers) | unit place ($10^0$) | 6 |
+| 七十一勺 | the tens place is 7; example 1 jak | tens ($10^1$) | 7 (example: 1 jak = 0.001 du) |
+| 五百六合 | the hundreds place is 5; example 6 hap | hundreds ($10^2$) | 5 (example: 6 hap = 0.06 du) |
+| 六千二升 | the thousands place is 6; example 2 seung | thousands ($10^3$) | 6 (example: 2 seung = 0.2 du) |
+| 一萬七斗 | the ten-thousands place is 1; example 7 du | ten-thousands ($10^4$) | 1 (example: 7 du) |
 | 八十即十萬位五石 | the hundred-thousands place is 8; example 5 seok | hundred-thousands place ($10^5$) | 8 (example: 5 seok = 75 du) |
-| 九百即百萬位三十 | the millions place is 9; example 30 | millions place ($10^6$) | 9 (example: 30 du) |
-| 八千即千萬位八百 | the ten-millions place is 8; example 800 | ten-millions place ($10^7$) | 8 (example: 800 du) |
-| 二萬即萬萬位四千 | the wanwan (eok) place is 2; example 4,000 | eok/wanwan place ($10^8$) | 2 (example: 4,000 du) |
+| 九百即百萬位三十 | the millions place is 9; example 30 | millions place ($10^6$) | 9 (example: 30 seok) |
+| 八千即千萬位八百 | the ten-millions place is 8; example 800 | ten-millions place ($10^7$) | 8 (example: 800 seok) |
+| 二萬即萬萬位四千 | the wanwan (eok) place is 2; example 4,000 | eok/wanwan place ($10^8$) | 2 (example: 4,000 seok) |
 | 是為億數 | confirmation of reaching the eok order | final place check | eok-order designation complete |
 
 Since the places reach the eok order, this is consistent with the phrase 是為億數 ("this is a number of the eok order").
@@ -824,7 +828,7 @@ The thousands place and the tens place share the same form with each other, and 
 When the count reaches 6 or more, the rod representing 5 is placed on top.
 
 六不積聚五不單張
-For 6, six individual rods are not piled up; for 5, a rod is not spread out alone at the bottom.
+For 6, six individual rods are not piled up; for 5, a single (upper) rod is not laid out alone.
 
 言十過身不滿自當
 When the count passes 10, the place value is carried up; when 10 is not filled, the number is taken as it stands in that place.
@@ -868,7 +872,7 @@ The vertical is the number of zhou (宙, time), and the horizontal is the number
 
 ## Commentary
 
-The counting-rod notation is a form in which a base-5 system is embedded within a base-10 system. For example, 6 is written as 5+1, and 7 is written as 2+5. When the place value changes, the rods are rotated. Through this, a reading rule arises: rods in the upright orientation occupy the $10^{2x}$ place, while rods in the inverted (rotated) orientation occupy the $10^{2n+1}$ place. This rotation rule is a great help not only for the mathematics of the past, but also for understanding modern techniques. Even setting aside the mathematico-philosophical declaration that the cosmos can be explained through mathematics, this is perfectly clear.
+The counting-rod notation is a form in which a base-5 system is embedded within a base-10 system. For example, 6 is written as 5+1, and 7 is written as 2+5. When the place value changes, the rods are rotated. Through this, a reading rule arises: rods in the upright orientation occupy the $10^{2n}$ place, while rods in the inverted (rotated) orientation occupy the $10^{2n+1}$ place. This rotation rule is a great help not only for the mathematics of the past, but also for understanding modern techniques. Even setting aside the mathematico-philosophical declaration that the cosmos can be explained through mathematics, this is perfectly clear.
 
 Suppose one were to notate f(x)/f'(x): the derivative is flipped in both orientation (horizontal and vertical) while dropping one dimension. Consider the case where the degree of the derivative was written down incorrectly by mistake. Suppose you intended to notate $f'(x)=3x^2+2$, the tangent line of $f(x)=x^3+2x+1$, but by mistake placed it in the position of $f(x)=3x^3+2x$. If you remembered even the rotation but erred only in the place value, you would immediately know that the position of the derivative notation is wrong, and you would only need to shift it one space to the right. Unfortunately, in the period when Choi Seok-jeong lived, calculus was only just beginning to develop even in the West, and it was of course out of the question that it had been imported into the East. Yet paradoxically, in this era when calculus has been imported and everyone knows the concept of the derivative, the place-value notation of counting rods happens to confer a great advantage at the verification stage. Accordingly, the supplementary commentary to this textbook likewise proceeds using counting rods whenever the state can be reused or whenever verification is important.
 
@@ -916,7 +920,7 @@ The pitch pipes, length measures, capacity measures, and the balance (律度量�
 
 𢖍運生䂓䂓圜生矩矩方生䋲䋲直生凖
 
-The balance (𢖍) in motion gives rise to the compass (䂓); the compass draws the circle; the carpenter's square (矩) makes the square; the inked line (䋲) makes the straight; and the level (凖) makes the flat.
+The balance beam (𢖍) in rotation gives rise to the compass (䂓); the roundness of the compass gives rise to the carpenter's square (矩); the squareness of the square gives rise to the inked line (䋲); and the straightness of the inked line gives rise to the level (凖).
 
 䂓矩䋲凖器之則也
 
@@ -1004,11 +1008,11 @@ likewise belongs to yang and division likewise belongs to yin, so the method of 
 
 reckoning (a higher-order operation). Addition and subtraction are multiplication and division without fixed rules, the very beginnings of the art of reckoning; multiplication and division are
 
-法之加減筭術之型範也傳曰斷木為棋院革為鞠
+法之加減筭術之型範也傳曰斷木為棋梡革為鞠
 
 addition and subtraction with fixed rules, the standard model of the art of reckoning. Tradition says: "Cut wood to make Go stones; bind leather to make a ball" —
 
-亦皆有法焉况於望術乏精微乎
+亦皆有法焉况於筭術之精微乎
 
 even these all have their rules; how much more so for the refined and subtle art of reckoning!
 
@@ -1020,9 +1024,9 @@ even these all have their rules; how much more so for the refined and subtle art
 
 The method of adding and the method of subtracting
 
-一為主加一得二加二得三加三得四加四得五加主得六加六得七加七得八加八得九
+一為主加一得二加二得三加三得四加四得五加五得六加六得七加七得八加八得九
 
-Taking 1 as the base, adding 1 yields 2, adding 2 yields 3, adding 3 yields 4, adding 4 yields 5, adding 5 (主=五) yields 6, adding 6 yields 7, adding 7 yields 8, and adding 8 yields 9.
+Taking 1 as the base, adding 1 yields 2, adding 2 yields 3, adding 3 yields 4, adding 4 yields 5, adding 5 yields 6, adding 6 yields 7, adding 7 yields 8, and adding 8 yields 9.
 
 二為主加一得三加二得四加三得五加四得六加五得七加六得八加七得九
 
@@ -1056,7 +1060,7 @@ Taking 8 as the base, adding 1 yields 9.
 
 Carrying addition (進加): adding 9 to 1 makes 10, and to 2
 
-(※ This passage connects with 加八成十三 and similar phrases that follow; it is the rule for carrying addition using the complement of 10.)
+(※ The final 二 continues into the next line, 加八成十; this is the rule for carrying addition using the complement of 10.)
 
 加八成十
 
@@ -1526,13 +1530,13 @@ The addition table in the main text enumerates all single-digit additions whose 
 |  7 |  8 |  9 |    |    |    |    |    |    |
 |  8 |  9 |    |    |    |    |    |    |    |
 
-Because of the commutative law of addition, recording only half of this table suffices to know all the results.
+Because of the commutative law of addition, this table is symmetric about its diagonal.
 
 ```text
 a + b = b + a
 ```
 
-For example, the main text contains `2 + 7 = 9` but does not separately repeat `7 + 2 = 9`.
+The main text records both `2 + 7 = 9` (二為主加七得九) and `7 + 2 = 9` (七為主加二得九); it lists every case for each base number without omitting equations that share a result.
 
 | Recorded equation | Equation with the same result |
 | --------- | ----------- |
@@ -1541,7 +1545,7 @@ For example, the main text contains `2 + 7 = 9` but does not separately repeat `
 | 3 + 6 = 9 | 6 + 3 = 9   |
 | 4 + 5 = 9 | 5 + 4 = 9   |
 
-Thus the addition table is constructed in a triangular form with duplicates removed.
+The table is triangular not because duplicates were removed, but because only sums of 9 or less are listed.
 
 ### 7. Addition Pairs That Make 10
 
@@ -2297,19 +2301,19 @@ Nine nines are eighty-one.
 
 *You have read more than a hundred lines of Classical Chinese, but all you have actually done is memorize the multiplication table.*
 
-致加减者存乎
+致加减者存乎乗除
 
-Is there one who brings addition and subtraction to their utmost?
+Bringing addition and subtraction to their utmost lies in multiplication and division;
 
-乗除妙乗除者存乎
+妙乗除者存乎九九
 
-Is there one who makes the marvel of multiplication and division reside in multiplication and division?
+making multiplication and division marvelous lies in the nine-nines (九九).
 
-九九如言九九八十一九
+如言九九八十一
 
-The "nine-nine" (九九) is like saying "nine nines are eighty-one (9×9=81)":
+When one says "nine nines are eighty-one (9×9=81)":
 
-九者九箇九也九九母數也八十一子數也
+九九者九箇九也九九母數也八十一子數也
 
 "nine-nine" means that there are nine nines. The "nine-nine" (9×9) is the mother number (母數, the original number), and the "eighty-one" (81) is the child number (子數, the number born as the result).
 
@@ -2319,7 +2323,7 @@ Likewise, in saying "eight nines are seventy-two (8×9=72)", "eight-nine" means 
 
 八為夫而九為妻也
 
-(Here) the 8 in front becomes the husband (the multiplier, the number that multiplies), and the 9 behind becomes the wife (the multiplicand, the number being multiplied).
+(Here) the 8 in front becomes the husband (元數), and the 9 behind becomes the wife (法數).
 
 諸數放此有四十五句或該而或省者圖以揭其全訣以提其要也
 

@@ -158,8 +158,8 @@ The order-7 magic square is transmitted under the distinctive historical scholar
 | (1, 48) || (43, 29) || (34, 34) || (30, 2) || (21, 10) || (42, 7) || (4, 46)
 |}
 
-=== Order-8 Isudo (易數圖) ===
-The order-8 magic square is transmitted under the distinctive historical scholarly name Isudo.
+=== Order-8 Yeoksudo (易數圖) ===
+The order-8 magic square is transmitted under the distinctive historical scholarly name Yeoksudo.
 
 ==== Positive-Number Diagram ====
 {| class="wikitable" style="text-align: center; margin: 1em auto;"
