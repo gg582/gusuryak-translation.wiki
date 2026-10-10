@@ -393,7 +393,7 @@ Thirty geun make 1 gyun (鈞),
 四鈞為石
 and four gyun make 1 seok (石).
 
-後世両下有錢分整里毫不用銖絫
+後世両下有錢分釐毫不用銖絫
 In later ages, below the ryang (兩) there are the jeon (錢), bun (分), ri (釐), and ho (毫), so the su (銖) and ryu (絫) are not used.
 
 十五斤為一穪
@@ -600,8 +600,8 @@ Borrowing ordinary numbers (凡數) to record the places applies to volume (量)
 六㣲十纎為微九毫
 6 is in the mi (微) place; ten seom (纖) make one mi. (Example column: 9 ho (毫))
 
-三忽十㣲為忽八整
-3 is in the hol (忽) place; ten mi make one hol. (Example column: 8 ri, reading 整 as 釐)
+三忽十㣲為忽八釐
+3 is in the hol (忽) place; ten mi make one hol. (Example column: 8 ri (釐))
 
 五絲十忽為絲七分
 5 is in the sa (絲) place; ten hol make one sa. (Example column: 7 bun (分))

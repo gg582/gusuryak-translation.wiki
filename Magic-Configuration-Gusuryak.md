@@ -88,7 +88,7 @@ For example, when the integers 1–20 are partitioned by this scheme, each group
 
 #### Revised Layout (1–21) and Petal Point Symmetry
 
-A second solution using every number from 1 to 21 appears in the *Gusuryak*, with the note: "Yang Hui's way of taking numbers skips numbers and cannot serve as a rule; therefore it is now revised like this. Removing the 15 of the center palace, the outer palaces together give 216, answering to the tally of Qian (乾之策); each palace gets 54, the number of six-nines (六九). Making 21 numbers serve as 25 is as before." (The transcription reads `無宮` and `二十二子`; since all four palaces really sum to 54 and the diagram uses 21 numbers, these are read as `每宮` and `二十一子`.)
+A second solution using every number from 1 to 21 appears in the *Gusuryak*, with the note: "Yang Hui's way of taking numbers skips numbers and cannot serve as a rule; therefore it is now revised like this. Removing the 15 of the center palace, the outer palaces together give 216, answering to the tally of Qian (乾之策); each palace gets 54, the number of six-nines (六九). Making 21 numbers serve as 25 is as before."
 
 | Palace | Elements | Sum |
 | --- | --- | ---: |
