@@ -1,4 +1,4 @@
-In [[Choi Seok-jeong]]'s [[Gusuryak]], there appear magic configurations, a modified form of the [[magic square]], which are introduced in this article. Square forms are covered in [[마방진/구수략]].
+In [[최석정]]'s [[구수략]], [[마법진]] — magic configurations, a modified form of the [[마방진]] — appear, which are introduced in this article. Square forms are covered in [[마방진/구수략]].
 
 Here, keeping the expression of the original text, when a partial-sum rule is present we call it N-ja-gakdeuk (N子各得), stating the partial-sum condition explicitly.
 
@@ -505,7 +505,7 @@ Excluding the one center cell leaves the following 270 cells.
 
 > 271 - 1 = 270
 
-In the [[Gusuryak]], this number is also explained as six times the sum of 1 through 9, namely 45.
+In the [[구수략]], this number is also explained as six times the sum of 1 through 9, namely 45.
 
 > 45 × 6 = 270
 
@@ -519,7 +519,7 @@ Since the k-th ring at distance k from the center consists of 6k cells, the ring
 
 > 1 + 6(1 + 2 + ··· + k) = 1 + 3k(k + 1)
 
-At k = 9 this value equals 1 + 270 = 271, the total cell count, and this corresponds to six times 1 + 2 + ··· + 9 = 45, namely the 逓加洛書數六倍 ("successively adding the Lo Shu numbers, sixfold") spoken of in the Gusuryak.
+At k = 9 this value equals 1 + 270 = 271, the total cell count, and this corresponds to six times 1 + 2 + ··· + 9 = 45, namely the 逓加洛書數六倍 ("successively adding the Lo Shu numbers, sixfold") spoken of in the [[구수략]].
 
 The abacus calculation of Naekjeok-beop reads as this number sequence laid out like a chain. First, 6 is added to the outer circumference 54 to obtain 60 (置外周添六淂六十 乃六觚數也). Dividing this by 6 gives 10, doubling it and subtracting 1 gives 19, the Jung-go-su (中觚數) (倍之得二十減一為十九為中觚數也). Afterwards 252 is obtained in the addition process (折半淂二百五十二), and finally adding the 19 set aside to it reaches 271 (加…寄左十九淂二百七十一).
 
