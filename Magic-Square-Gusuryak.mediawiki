@@ -224,6 +224,16 @@ The order-8 magic square is transmitted under the distinctive historical scholar
 == Yukyukdo (六六圖) ==
 This is a 6×6 magic square in which every row, column, and main diagonal sums to 111. The Gusu-ryak contains two forms of the Yukyukdo.
 
+Both examples follow the same plan. Divide the 6×6 square into nine 2×2 blocks, and let L be the number of the Lo Shu L = (4 9 2 / 3 5 7 / 8 1 6) at the block's position. Every cell then holds
+
+: v = L + 9k,  k ∈ {0, 1, 2, 3}
+
+so each block contains the four numbers L, L+9, L+18, L+27 once each. The top-left block (L=4), for example, holds 4, 13, 22, 31, and the central block (L=5) holds 5, 14, 23, 32. Each block therefore sums to 4L+54, and the nine block sums 70 90 62 / 66 74 82 / 86 58 78 again follow the Lo Shu arrangement.
+
+The 6×6 array of the k values has every row, column and main diagonal summing to 9. The Lo Shu part contributes 2×15=30 to each line and the k part 9×9=81, so each line sums to 30+81=111.
+
+The two examples use the same four numbers in every block and differ only in how k is placed inside the blocks. Since 6 leaves remainder 2 on division by 4, no associative magic square (in which every two cells symmetric about the centre sum to 37) and no pandiagonal magic square (in which even the broken diagonals sum to 111) exists of this order. Neither example is therefore associative or pandiagonal.
+
 === Example 1 ===
 {| class="wikitable" style="text-align: center; margin: 1em auto;"
 |-
