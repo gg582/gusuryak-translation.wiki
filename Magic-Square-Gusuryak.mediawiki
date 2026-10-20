@@ -62,7 +62,7 @@ This 5×5 magic-square construction generates a Positive-Number Diagram and a Ne
 ==== Positive-Number Diagram ====
 {| class="wikitable" style="text-align: center; margin: 1em auto;"
 |-
-| 1 || 23 || 15 || 4 || 21
+| 1 || 23 || 16 || 4 || 21
 |-
 | 15 || 14 || 7 || 18 || 11
 |-
@@ -84,7 +84,7 @@ This 5×5 magic-square construction generates a Positive-Number Diagram and a Ne
 |-
 | 22 || 16 || 29 || 24 || 14
 |-
-| 31 || 19 || 9 || 15 || 30
+| 32 || 19 || 9 || 15 || 30
 |}
 
 ==== Superposition Diagram ====
@@ -98,7 +98,7 @@ This 5×5 magic-square construction generates a Positive-Number Diagram and a Ne
 |-
 | (20, 22) || (8, 16) || (19, 29) || (12, 24) || (6, 14)
 |-
-| (5, 32) || (3, 19) || (19, 9) || (22, 15) || (25, 30)
+| (5, 32) || (3, 19) || (10, 9) || (22, 15) || (25, 30)
 |}
 
 === Order-7 Haengsudo (行數圖) ===
@@ -125,37 +125,37 @@ The order-7 magic square is transmitted under the distinctive historical scholar
 ==== Negative-Number Diagram ====
 {| class="wikitable" style="text-align: center; margin: 1em auto;"
 |-
-| 4 || 43 || 40 || 48 || 16 || 21 || 2
+| 4 || 43 || 40 || 49 || 16 || 21 || 2
 |-
 | 44 || 8 || 33 || 9 || 36 || 15 || 30
 |-
 | 38 || 19 || 26 || 11 || 27 || 22 || 32
 |-
-| 3 || 13 || 5 || 25 || 43 || 37 || 47
+| 3 || 13 || 5 || 25 || 45 || 37 || 47
 |-
-| 18 || 38 || 23 || 39 || 24 || 31 || 12
+| 18 || 28 || 23 || 39 || 24 || 31 || 12
 |-
-| 20 || 35 || 14 || 4 || 17 || 42 || 6
+| 20 || 35 || 14 || 41 || 17 || 42 || 6
 |-
-| 48 || 29 || 34 || 2 || 10 || 7 || 46
+| 48 || 29 || 34 || 1 || 10 || 7 || 46
 |}
 
 ==== Superposition Diagram ====
 {| class="wikitable" style="text-align: center; margin: 1em auto;"
 |-
-| (46, 4) || (8, 43) || (16, 40) || (20, 48) || (29, 16) || (7, 21) || (49, 2)
+| (46, 4) || (8, 43) || (16, 40) || (20, 49) || (29, 16) || (7, 21) || (49, 2)
 |-
 | (3, 44) || (40, 8) || (35, 33) || (36, 9) || (18, 36) || (41, 15) || (2, 30)
 |-
 | (44, 38) || (12, 19) || (33, 26) || (23, 11) || (19, 27) || (38, 22) || (6, 32)
 |-
-| (28, 3) || (26, 13) || (11, 5) || (25, 25) || (39, 43) || (24, 37) || (22, 47)
+| (28, 3) || (26, 13) || (11, 5) || (25, 25) || (39, 45) || (24, 37) || (22, 47)
 |-
-| (5, 18) || (37, 38) || (31, 23) || (27, 39) || (17, 24) || (13, 31) || (45, 12)
+| (5, 18) || (37, 28) || (31, 23) || (27, 39) || (17, 24) || (13, 31) || (45, 12)
 |-
-| (48, 20) || (9, 35) || (15, 14) || (14, 4) || (32, 17) || (10, 42) || (47, 6)
+| (48, 20) || (9, 35) || (15, 14) || (14, 41) || (32, 17) || (10, 42) || (47, 6)
 |-
-| (1, 48) || (43, 29) || (34, 34) || (30, 2) || (21, 10) || (42, 7) || (4, 46)
+| (1, 48) || (43, 29) || (34, 34) || (30, 1) || (21, 10) || (42, 7) || (4, 46)
 |}
 
 === Order-8 Yeoksudo (易數圖) ===
@@ -406,7 +406,7 @@ These are 10×10 magic squares of the Baekjado family recorded in manuscript cop
 
 === Baekjado (百子圖) ===
 
-This is a 10×10 magic square in which every row, column, and main diagonal sums to 505.
+This is a 10×10 square in which every row and column sums to 505. The two main diagonals sum to 470 and 540 in the original and to 490 and 520 in the corrected version.
 
 ==== Original ====
 {| class="wikitable" style="text-align: center; margin: 1em auto;"
@@ -443,9 +443,9 @@ This is a 10×10 magic square in which every row, column, and main diagonal sums
 |-
 | 97 || 84 || 77 || 64 || 57 || 44 || 37 || 24 || 17 || 4
 |-
-| 96 || 86 || 75 || 66 || 55 || 46 || 35 || 26 || 15 || 95
+| 96 || 86 || 75 || 66 || 55 || 46 || 35 || 26 || 15 || 5
 |-
-| 6 || 16 || 25 || 36 || 45 || 56 || 65 || 76 || 85 || 5
+| 6 || 16 || 25 || 36 || 45 || 56 || 65 || 76 || 85 || 95
 |-
 | 87 || 7 || 34 || 27 || 54 || 47 || 74 || 67 || 94 || 14
 |-
@@ -466,11 +466,19 @@ This is a 10×10 magic square in which every row, column, and main diagonal sums
 |-
 | (row 5, column 3) || 25 || 75 || <nowiki>+50</nowiki>
 |-
+| (row 5, column 4) || 36 || 66 || <nowiki>+30</nowiki>
+|-
+| (row 5, column 5) || 45 || 55 || <nowiki>+10</nowiki>
+|-
+| (row 5, column 6) || 56 || 46 || <nowiki>-10</nowiki>
+|-
+| (row 5, column 7) || 65 || 35 || <nowiki>-30</nowiki>
+|-
 | (row 5, column 8) || 76 || 26 || <nowiki>-50</nowiki>
 |-
 | (row 5, column 9) || 85 || 15 || <nowiki>-70</nowiki>
 |-
-| (row 5, column 10) || 96 || 95 || <nowiki>-1</nowiki>
+| (row 5, column 10) || 96 || 5 || <nowiki>-91</nowiki>
 |-
 | (row 6, column 1) || 95 || 6 || <nowiki>-89</nowiki>
 |-
@@ -478,11 +486,19 @@ This is a 10×10 magic square in which every row, column, and main diagonal sums
 |-
 | (row 6, column 3) || 75 || 25 || <nowiki>-50</nowiki>
 |-
+| (row 6, column 4) || 66 || 36 || <nowiki>-30</nowiki>
+|-
+| (row 6, column 5) || 55 || 45 || <nowiki>-10</nowiki>
+|-
+| (row 6, column 6) || 46 || 56 || <nowiki>+10</nowiki>
+|-
+| (row 6, column 7) || 35 || 65 || <nowiki>+30</nowiki>
+|-
 | (row 6, column 8) || 26 || 76 || <nowiki>+50</nowiki>
 |-
 | (row 6, column 9) || 15 || 85 || <nowiki>+70</nowiki>
 |-
-| (row 6, column 10) || 6 || 5 || <nowiki>-1</nowiki>
+| (row 6, column 10) || 6 || 95 || <nowiki>+89</nowiki>
 |-
 | (row 7, column 1) || 14 || 87 || <nowiki>+73</nowiki>
 |-
