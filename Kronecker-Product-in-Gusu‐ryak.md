@@ -34,7 +34,7 @@
 
 # Commentary
 
-While the Base Diagrams (母數圖) of 07 and 08 lay out ordered pairs $(a, b)$, the Multiplicand Diagrams (子數圖) of 09 place the product $a \times b$—namely, the multiplication table value—into each cell. Just as the rows and columns of the Base Diagrams sum to 90, those of the Multiplicand Diagrams sum to 225. The 81 cells contain each of the 81 unique products from the multiplication table exactly once—adhering perfectly to the principle of **nine times nine equals eighty-one (九九八十一)**.
+While the Base Diagrams (母數圖) of 07 and 08 lay out ordered pairs $(a, b)$, the Multiplicand Diagrams (子數圖) of 09 place the products $a \times b$—namely, the multiplication table values. A cell does not, however, hold the product of the pair in the same cell of the Base Diagram. Just as the rows and columns of the Base Diagrams sum to 90, those of the Multiplicand Diagrams sum to 225. The 81 cells contain each of the 81 unique products from the multiplication table exactly once—adhering perfectly to the principle of **nine times nine equals eighty-one (九九八十一)**.
 
 The following details the cross-examination and structural analysis of both diagrams.
 
