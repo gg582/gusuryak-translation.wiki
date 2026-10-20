@@ -738,3 +738,6 @@ The original uses each of 1–100 once, but rows 5–6 and columns 3 and 8 do no
 |}
 
 == Notes ==
+
+== In-depth study ==
+Computed properties of every square and a comparison with magic-square families (associative, pandiagonal, compact, compound, Latin decomposition and others) are collected in [[In-depth Study of Gusuryak Squares]].
