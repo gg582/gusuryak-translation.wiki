@@ -272,6 +272,60 @@ Adding the sums of the Water group and the Earth group and dividing by 2 gives t
 
 Adding the sums of the Fire group and the Metal group and dividing by 2 gives the sum of the Wood group.
 
+#### Source text
+
+> 一六水 二七火 三八木 四九金 五十土
+> 此圖水土相滲 金火相守 兩木相摩
+> 傳曰 木與木相摩則然 金與火相守則流
+
+| Source | Translation |
+| --- | --- |
+| 一六水 二七火 三八木 四九金 五十土 | 1 and 6 are Water, 2 and 7 Fire, 3 and 8 Wood, 4 and 9 Metal, 5 and 10 Earth. |
+| 此圖水土相滲 | In this diagram Water and Earth seep into each other. |
+| 金火相守 | Metal and Fire keep to each other (stay together). |
+| 兩木相摩 | The two Woods rub against each other. |
+| 傳曰 木與木相摩則然 | It is handed down: when wood rubs against wood, it catches fire; |
+| 金與火相守則流 | when metal stays with fire, it (melts and) flows. |
+
+The two lines after 傳曰 quote *Zhuangzi*, "External Things" (外物): "木與木相摩則然，金與火相守則流". 然 is neither a misprint nor a loose phonetic loan. It is the original character for "to burn" (*Shuowen Jiezi*: "然，燒也"). 燃 is a later form that added another 火 after 然 came to mean mostly "so, thus". "則然" therefore reads "then it catches fire".
+
+#### Reinterpretation: the three types of complement pair
+
+All five palaces (2×2 blocks) of the Hado-saodo sum to 42, and each splits exactly into two complement pairs with sum 21.
+
+| Palace | Four numbers | Complement pairs (sum 21) | Phase content | Source phrase |
+| --- | --- | --- | --- | --- |
+| Top | 19, 2, 7, 14 | (2,19), (7,14) | Fire 2, Metal 2 | 金火相守 |
+| Right | 4, 17, 12, 9 | (4,17), (9,12) | Fire 2, Metal 2 | 金火相守 |
+| Centre | 5, 16, 11, 10 | (5,16), (10,11) | Water 2, Earth 2 | 水土相滲 |
+| Bottom | 15, 1, 6, 20 | (1,20), (6,15) | Water 2, Earth 2 | 水土相滲 |
+| Left | 13, 8, 18, 3 | (3,18), (8,13) | Wood 4 | 兩木相摩 |
+
+Because 21 ≡ 1 (mod 5), the involution n ↦ 21 − n acts on the phase labels as r ↦ 1 − r (mod 5). It sends Water (1) ↔ Earth (0), Fire (2) ↔ Metal (4) and Wood (3) ↔ Wood (3). This involution has exactly three orbit types, and the phrases **水土相滲 · 金火相守 · 兩木相摩** list all three. Wood is its unique fixed point (self-complementary), so its partner is again Wood. That is why "two Woods" form a pair and all four Wood numbers sit together in the left palace. The palace sum 42 follows as 2 × 21, and 34 + 50 = 38 + 46 = 2 × 42 above is the same involution seen at the level of whole groups.
+
+The *Zhuangzi* lines after 傳曰 are read as a literary gloss that attaches images from nature to these three pairings.
+
+#### Testing the Wood × Wood multiplicative reading
+
+One reading takes 相摩 as multiplication, so that the product of Wood numbers would produce the Fire group. We tested it the same way on every diagram in this article.
+
+* Mod 5, Wood · Wood = 3 · 3 = 9 ≡ 4, which is **Metal**. Of the 124 Wood·Wood pairs that lie inside a palace across 17 diagrams, none has a Fire product. This is an algebraic fact and holds for any layout.
+* Reducing products mod N or mod C (the complement sum) and checking against the diagram's Fire numbers gives 8/124 and 34/124, against a base-rate expectation of about 24.5. Neither is significant after multiple-comparison correction.
+* The Wood (left) palace of the Saodo holds no Fire element, so "catches fire" is not reflected in the layout either.
+
+Reading 則然 as the result of a product therefore does not hold. As a side structure, the pair product n·(21−n) mod 5 is Earth for a Water–Earth pair, Wood for a Fire–Metal pair and Metal for a Wood–Wood pair, so under multiplication 相守 and 相摩 trade elements. Fire arises only as Wood³ ≡ 2 or Wood · Metal ≡ 2.
+
+Wood is self-complementary only when the complement sum satisfies C ≡ 1 (mod 5), and only then do the three types Water–Earth, Fire–Metal and Wood–Wood appear. The Nakseo-sagudo (all 9 palaces split into these three types), Nakseo-palgudo, Hado-chilodo, Hado-palodo, Hado-guodo and Nakseo-yukgodo belong to this family. In the Hado-palodo in particular, each palace's phase content repeats the Saodo's, with the same type in the same position. In other families Wood's partner changes: Fire when C ≡ 0 (Beomsu-yong-odo, Jangchaek-yong-childo, Junggwae-yong-paldo, Gichaek-yong-paldo), Metal when C ≡ 2, Earth when C ≡ 3 and Water when C ≡ 4.
+
+| Reading | Verdict |
+| --- | --- |
+| 相摩 = product mod 5, Wood·Wood → Fire | Rejected (always Metal, 124/124) |
+| 相摩 = product reduced mod N or mod C | Not significant |
+| 相滲·相守·相摩 = the three orbit types of the complement involution n ↦ C−n | Accepted |
+| 則然·則流 = Five-Phase images quoted from *Zhuangzi* | Accepted |
+
+For details see [Source-text reinterpretation](https://github.com/gg582/gusuryak-translation/blob/graphs/english/01-saodo-family/hado-saodo-5-coloring/docs/source_text_reinterpretation.en.md) and [Wood-product audit](https://github.com/gg582/gusuryak-translation/blob/graphs/english/04-unification/wood-product-audit/README.md).
+
 #### Generalized sequence
 
 The five groups, centered on the Wood group, yield the following symmetric relationships when the sums of the groups are compared.
