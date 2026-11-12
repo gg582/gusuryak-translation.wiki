@@ -79,9 +79,9 @@ Divided by the Five Phases, Water 112, Fire 119, and Wood 126 each appear seven 
 
 ![Nakseo Chilgudo](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/graphs/korean/01-saodo-family/%EB%82%99%EC%84%9C%EC%B9%A0%EA%B5%AC%EB%8F%84/rotation_corrected_overview.png)
 
-As shown in the figure above, a magic configuration in which each of nine palaces consists of one center and six surrounding numbers, and the sums of the seven numbers forming each palace are all equal, is called Nakseo Chilgudo (洛書七九圖). It has a Chilja-gakdeuk (七子各得) structure, and the original constraints are: "the sum of the seven numbers of each palace is 224, and the numbers 1 through 63 are each written exactly once."
+As shown in the figure above, a magic configuration in which each of nine palaces consists of one center and six surrounding numbers, and the sums of the seven numbers forming each palace are all equal, is called Nakseo Chilgudo (洛書七九圖). Its annotation is 七子各得二百二十四數, and the original constraints are: "the sum of the seven numbers of each palace is 224, and the numbers 1 through 63 are each written exactly once."
 
-The numbers 1 through 63 are each used exactly once. The sum of every palace is 224, which is seven times the mean 32 of 1–63. Since 9 × 7 = 63, 作 (made) and 用 (used) coincide, so the diagram is an exact partition without overlap. The currently transcribed copy has cells that conflict with the original constraints, so corrected values aiming to satisfy both the sum 224 and the numbers 1–63 simultaneously are used (corrected cells are shown in gray).
+The numbers 1 through 63 are each used exactly once. The sum of every palace is 224, which is seven times the mean 32 of 1–63. Since 9 × 7 = 63, 作 (made) and 用 (used) coincide, so the diagram is an exact partition without overlap.
 
 | Palace | Center | Six surrounding numbers | Sum |
 | --- | --- | --- | --- |
@@ -101,7 +101,9 @@ The numbers 1 through 63 are each used exactly once. The sum of every palace is 
 
 As shown in the figure above, a magic configuration in which the nine well (井) positions are left empty on a 7×7 grid and numbers are arranged in the eight surrounding cells of each is called Nakseo Palgudo (洛書八九圖). In the name O-pal-jeong-jeon-do (五八井田圖), 五八 = 40 is the total count of numbers written, and the eight cells each well obtains correspond to the 八 of 八子各得.
 
-The numbers 1 through 40 are each used exactly once. The eight-cell sum of each of the nine wells is 164, which is eight times the mean 20.5 of 1–40. Due to overlap, the structure has 9 × 8 = 72 positions (七十二子用) while the actual numbers are 40 (四十子作), and the per-cell duplication degrees are: 16 cells belong to 1 well, 20 cells to 2 wells, and 4 cells to 4 wells. In the earlier reconstruction, some wells had sums deviating to 160–168; restoring them requires correcting only six cells so that every sum becomes 164.
+The numbers 1 through 40 are each used exactly once. By the annotation, the eight-cell sum of each of the nine wells is 164, which is eight times the mean 20.5 of 1–40. Due to overlap, the structure has 9 × 8 = 72 positions (七十二子用) while the actual numbers are 40 (四十子作), and the per-cell duplication degrees are: 16 cells belong to 1 well, 20 cells to 2 wells, and 4 cells to 4 wells.
+
+The diagram as printed does not satisfy its annotation: only five of the nine wells sum to 164, and the others give 160, 163, 165 and 168. The Jung–Heo (2006) annotated translation also emends it; the table below is an emendation found independently with a solver, which changes six cells (two 3-cycles) so that all nine wells sum to 164.
 
 | Well (row, col) | Eight numbers | Sum |
 | --- | --- | --- |
@@ -115,7 +117,7 @@ The numbers 1 through 40 are each used exactly once. The eight-cell sum of each 
 | (3,2) | 15, 22, 31, 38, 20, 3, 14, 21 | 164 |
 | (3,3) | 31, 10, 35, 20, 2, 21, 39, 6 | 164 |
 
-The same eight-numbers-each rule pairs with the Gusuryak-series Palja-gakdeuk (八子各得), in which the palaces are divided exactly into five palaces (each palace sum likewise 164). Nakseo Palgudo can be seen as that rule spread with overlaps across nine wells.
+The same eight-numbers-each rule pairs with the Hado-palodo, in which the palaces are divided exactly into five palaces (each palace sum likewise 164). Nakseo Palgudo can be seen as that rule spread with overlaps across nine wells.
 
 ## Beomsu-yong-odo
 
@@ -172,14 +174,7 @@ The simplest derivation is to arrange the numbers 10–81 in pairs summing to 91
 
 ![Nakseo Gugudo source reading](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/graphs/korean/01-saodo-family/%EB%82%99%EC%84%9C%EA%B5%AC%EA%B5%AC%EB%8F%84/magic_square_complex_recreated.png)
 
-The original diagram has all nine palaces inscribed correctly. The palaces are laid out as the Luoshu itself, 四·九·二 / 三·五·七 / 八·一·六. Transcribing it palace by palace from palace 四 — each palace in the order of center number, then ring clockwise from the upper-left cell — four cells were transcribed incorrectly. Correcting these transcription errors against the original gives an arrangement different from the 91 complement-pair reconstruction above, while keeping every palace sum at 369.
-
-| Palace (center) | Transcription error | Value inscribed in the original |
-| --- | --- | --- |
-| 四 (4) | last ring cell dropped during transcription | 47 |
-| 三 (3) | 19 transcribed as 71 | 19 |
-| 七 (7) | 31 transcribed as 3 | 31 |
-| 六 (6) | 30 transcribed as 38 | 30 |
+The palaces are laid out as the Luoshu itself, 四·九·二 / 三·五·七 / 八·一·六. Reading each palace as center number, then ring clockwise from the upper-left cell, gives an arrangement different from the 91 complement-pair reconstruction above.
 
 In this reading, the 91 complement-pair rule mostly disappears, and instead a **mod-9 transversal rule** holds exactly in every palace. The eight ring numbers of each palace carry the eight mod-9 residue classes exactly once each, except that the residue class of its own center is missing. Hence each whole cluster (center + ring) is a complete transversal carrying the mod-9 residues 0–8 exactly once each, and since the residue sum 36 ≡ 0 (mod 9), every cluster sum is a multiple of 9, making 369 = 9 × 41 natural.
 
@@ -195,7 +190,7 @@ In this reading, the 91 complement-pair rule mostly disappears, and instead a **
 | 九 (9) | 49, 57, 17, 73, 41, 25, 65, 33 | 360 | 369 | 0 |
 | 二 (2) | 54, 43, 67, 10, 59, 21, 78, 35 | 367 | 369 | 2 |
 
-The nine numbers belonging to residue class r (mod 9), {r, r+9, …, r+72}, are spread one per palace across the nine palaces, and in the palace whose center is r only r itself (the center) remains. The four values 47, 19, 31, 30 inscribed in the original are precisely the values required by this mod-9 distribution rule. In other words, the gakdeuk sum 369 of the source and the mod-9 structure are equivalent constraints, and the reading satisfies both simultaneously.
+The nine numbers belonging to residue class r (mod 9), {r, r+9, …, r+72}, are spread one per palace across the nine palaces, and in the palace whose center is r only r itself (the center) remains. The annotated sum 369 holds together with this mod-9 distribution rule.
 
 ## Huchaek-yong-gudo
 
@@ -309,8 +304,8 @@ The *Zhuangzi* lines after 傳曰 are read as a literary gloss that attaches ima
 
 One reading takes 相摩 as multiplication, so that the product of Wood numbers would produce the Fire group. We tested it the same way on every diagram in this article.
 
-* Mod 5, Wood · Wood = 3 · 3 = 9 ≡ 4, which is **Metal**. Of the 124 Wood·Wood pairs that lie inside a palace across 17 diagrams, none has a Fire product. This is an algebraic fact and holds for any layout.
-* Reducing products mod N or mod C (the complement sum) and checking against the diagram's Fire numbers gives 8/124 and 34/124, against a base-rate expectation of about 24.5. Neither is significant after multiple-comparison correction.
+* Mod 5, Wood · Wood = 3 · 3 = 9 ≡ 4, which is **Metal**. Of the 134 Wood·Wood pairs that lie inside a palace across 17 diagrams, none has a Fire product. This is an algebraic fact and holds for any layout.
+* Reducing products mod N or mod C (the complement sum) and checking against the diagram's Fire numbers gives 8/134 and 38/134, against a base-rate expectation of about 27.0. After Bonferroni correction p ≈ 0.04, which is borderline, but the phase of the product shifts with the quotient, so there is no structural reason.
 * The Wood (left) palace of the Saodo holds no Fire element, so "catches fire" is not reflected in the layout either.
 
 Reading 則然 as the result of a product therefore does not hold. As a side structure, the pair product n·(21−n) mod 5 is Earth for a Water–Earth pair, Wood for a Fire–Metal pair and Metal for a Wood–Wood pair, so under multiplication 相守 and 相摩 trade elements. Fire arises only as Wood³ ≡ 2 or Wood · Metal ≡ 2.
@@ -319,8 +314,8 @@ Wood is self-complementary only when the complement sum satisfies C ≡ 1 (mod 5
 
 | Reading | Verdict |
 | --- | --- |
-| 相摩 = product mod 5, Wood·Wood → Fire | Rejected (always Metal, 124/124) |
-| 相摩 = product reduced mod N or mod C | Not significant |
+| 相摩 = product mod 5, Wood·Wood → Fire | Rejected (always Metal, 134/134) |
+| 相摩 = product reduced mod N or mod C | Borderline, no structural reason |
 | 相涵·相守·相摩 = the three orbit types of the complement involution n ↦ C−n | Accepted |
 | 則然·則流 = Five-Phase images quoted from *Zhuangzi* | Accepted |
 
@@ -342,27 +337,28 @@ The five groups, centered on the Wood group, yield the following symmetric relat
 
 ![Hado-chilodo](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/graphs/korean/02-gakdeuk-series/%EC%B9%A0%EC%9E%90%EA%B0%81%EB%93%9D-%EC%9D%BC%EA%B3%B1%EC%9D%B4-%EB%94%B0%EB%A1%9C%EB%94%B0%EB%A1%9C/%E4%B8%83%E5%AD%90%E5%90%84%E5%BE%97_%EC%98%88%EC%8B%9C.png)
 
-| Direction | Center | Surrounding slots | Sum |
+Five hexagonal clusters are laid out in a cross; each has a centre and six vertices. The annotation is 七子各得一百二十六數: each group of seven obtains 126. The numbers 1–35 are each used once, so 5 × 126 = 630 = 1 + 2 + … + 35.
+
+Vertices are listed clockwise from a starting vertex. The top and bottom hexagons have a vertex at the top, which is the starting vertex; the left, centre and right hexagons have an edge at the top, and the starting vertex is its left end.
+
+| Direction | Center | Vertices | Sum |
 | --- | --- | --- | --- |
-| Top | 2 | 29, 1, 24, 34, 11, 19 | 120 |
-| Left | 3 | 6, 33, 23, 13, 34, 8 | 120 |
-| Center | 5 | 22, 7, 20, 30, 26, 10 | 120 |
-| Right | 4 | 15, 28, 9, 18, 32, 14 | 120 |
-| Bottom | 1 | 35, 16, 21, 24, 6, 17 | 120 |
+| Top | 2 | 7, 24, 34, 11, 19, 29 | 126 |
+| Left | 3 | 18, 33, 23, 13, 28, 8 | 126 |
+| Center | 5 | 31, 20, 12, 26, 10, 22 | 126 |
+| Right | 4 | 15, 27, 9, 25, 32, 14 | 126 |
+| Bottom | 1 | 16, 21, 30, 6, 17, 35 | 126 |
 
-All five clusters must satisfy the partial sum 120, and the center values are fixed at 1–5.
+Since 36 ≡ 1 (mod 5), n ↦ 36 − n exchanges Water and Earth and Fire and Metal, and keeps Wood. The left cluster is the whole Wood class (3, 8, 13, 18, 23, 28, 33): (3, 33), (8, 28), (13, 23) are complement pairs and 18 is the fixed point. Each other cluster holds two complement pairs summing to 36 and three numbers summing to 54.
 
-This creates the following derived properties.
-
-| Direction | Center | Formula | Surrounding sum | Surrounding slot values |
+| Direction | Complement pairs (sum 36) | Pair type | Remaining three | Sum |
 | --- | --- | --- | --- | --- |
-| Top | 2 | 120 - 2 | 118 | 29, 1, 24, 34, 11, 19 |
-| Left | 3 | 120 - 3 | 117 | 6, 33, 23, 13, 34, 8 |
-| Center | 5 | 120 - 5 | 115 | 22, 7, 20, 30, 26, 10 |
-| Right | 4 | 120 - 4 | 116 | 15, 28, 9, 18, 32, 14 |
-| Bottom | 1 | 120 - 1 | 119 | 35, 16, 21, 24, 6, 17 |
+| Top | (2, 34), (7, 29) | Fire–Metal | 24, 11, 19 | 54 |
+| Right | (4, 32), (27, 9) | Fire–Metal | 15, 25, 14 | 54 |
+| Center | (5, 31), (26, 10) | Water–Earth | 20, 12, 22 | 54 |
+| Bottom | (1, 35), (30, 6) | Water–Earth | 16, 21, 17 | 54 |
 
-The surrounding sums form an arithmetic progression increasing by 1 in the order center, right, left, top, bottom.
+Top and right are 金火相守, centre and bottom 水土相涵, and left 兩木相摩: the pair types sit where they sit in the Hado-saodo. The phase class sums are Water 112, Fire 119, Wood 126, Metal 133, Earth 140 (step 7), and the Wood sum equals the cluster sum.
 
 ### Hado-palodo
 
@@ -432,7 +428,7 @@ The palace sum rule follows an arithmetic progression model determined by the ce
 
 The total sum of all numbers is 1035, and the sum of the 9 numbers belonging to each palace is equal at 207.
 
-Unlike Palja-gakdeuk, which leaves the center empty, it has a 3×3 grid graph structure with the center cell filled. Each palace consists of 9 nodes and 12 edges, and the minimum cycle length is 4. The whole magic configuration is a single connected graph in which the outer palaces join around the center palace.
+Unlike the Hado-palodo, which leaves the center empty, it has a 3×3 grid graph structure with the center cell filled. Each palace consists of 9 nodes and 12 edges, and the minimum cycle length is 4. The whole magic configuration is a single connected graph in which the outer palaces join around the center palace.
 
 | Palace | Elements | Sum |
 | --- | --- | --- |
@@ -458,7 +454,7 @@ This is the wuxing distribution table classifying the numbers 1 through 45 by th
 | Metal | 4 | 4, 9, 14, 19, 24, 29, 34, 39, 44 | 216 |
 | Earth | 0 | 5, 10, 15, 20, 25, 30, 35, 40, 45 | 225 |
 
-Unlike Palja-gakdeuk, there is no palace monopolizing a particular wuxing element; instead, each palace cross-arranges a different wuxing combination so that all palace sums are unified at 207, the Wood group total.
+Unlike the Hado-palodo, there is no palace monopolizing a particular wuxing element; instead, each palace cross-arranges a different wuxing combination so that all palace sums are unified at 207, the Wood group total.
 
 #### Partial sums by position and unique invariants
 
