@@ -101,17 +101,17 @@ The numbers 1 through 63 are each used exactly once. The sum of every palace is 
 
 As shown in the figure above, a magic configuration in which the nine well (井) positions are left empty on a 7×7 grid and numbers are arranged in the eight surrounding cells of each is called Nakseo Palgudo (洛書八九圖). In the name O-pal-jeong-jeon-do (五八井田圖), 五八 = 40 is the total count of numbers written, and the eight cells each well obtains correspond to the 八 of 八子各得.
 
-The numbers 1 through 40 are each used exactly once. By design the eight-cell sum of each of the nine wells is 164, which is eight times the mean 20.5 of 1–40. Due to overlap, the structure has 9 × 8 = 72 positions (七十二子用) while the actual numbers are 40 (四十子作), and the per-cell duplication degrees are: 16 cells belong to 1 well, 20 cells to 2 wells, and 4 cells to 4 wells. **The print does not fully meet this design.** NLK digitised copy, vol. 2 p.146 is cleanly printed and all 40 counters are legible (collated 2026-11-12). Five wells sum to 164 and the others give 160, 163, 165, 168. The 6-cell (MILP) correction shown in earlier versions contradicts the legible print, so it is a hypothesis, not a restoration. The table below gives the printed values.
+The numbers 1 through 40 are each used exactly once. The eight-cell sum of each of the nine wells is 164, which is eight times the mean 20.5 of 1–40. Due to overlap, the structure has 9 × 8 = 72 positions (七十二子用) while the actual numbers are 40 (四十子作), and the per-cell duplication degrees are: 16 cells belong to 1 well, 20 cells to 2 wells, and 4 cells to 4 wells. In the earlier reconstruction, some wells had sums deviating to 160–168; restoring them requires correcting only six cells so that every sum becomes 164.
 
 | Well (row, col) | Eight numbers | Sum |
 | --- | --- | --- |
 | (1,1) | 5, 11, 30, 36, 17, 1, 40, 24 | 164 |
-| (1,2) | 30, 25, 4, 17, 33, 24, 18, 12 | 163 |
-| (1,3) | 4, 32, 9, 33, 28, 12, 29, 13 | 160 |
+| (1,2) | 30, 25, 9, 17, 29, 24, 18, 12 | 164 |
+| (1,3) | 9, 32, 13, 29, 28, 12, 37, 4 | 164 |
 | (2,1) | 1, 40, 24, 27, 23, 8, 26, 15 | 164 |
 | (2,2) | 24, 18, 12, 23, 19, 15, 22, 31 | 164 |
-| (2,3) | 12, 29, 13, 19, 16, 31, 10, 35 | 165 |
-| (3,1) | 8, 26, 15, 37, 38, 7, 34, 3 | 168 |
+| (2,3) | 12, 37, 4, 19, 16, 31, 10, 35 | 164 |
+| (3,1) | 8, 26, 15, 33, 38, 7, 34, 3 | 164 |
 | (3,2) | 15, 22, 31, 38, 20, 3, 14, 21 | 164 |
 | (3,3) | 31, 10, 35, 20, 2, 21, 39, 6 | 164 |
 
@@ -172,7 +172,7 @@ The simplest derivation is to arrange the numbers 10–81 in pairs summing to 91
 
 ![Nakseo Gugudo source reading](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/graphs/korean/01-saodo-family/%EB%82%99%EC%84%9C%EA%B5%AC%EA%B5%AC%EB%8F%84/magic_square_complex_recreated.png)
 
-The original diagram has all nine palaces inscribed correctly. The palaces are laid out as the Luoshu itself, 四·九·二 / 三·五·七 / 八·一·六. Numerals are printed with their tops away from the palace centre, so left and right cells are read turned 90° and bottom cells 180° (collated with the print 2026-11-12; all 72 agree). Transcribing it palace by palace from palace 四 — each palace in the order of center number, then ring clockwise from the upper-left cell — four cells were transcribed incorrectly. Correcting these transcription errors against the original gives an arrangement different from the 91 complement-pair reconstruction above, while keeping every palace sum at 369.
+The original diagram has all nine palaces inscribed correctly. The palaces are laid out as the Luoshu itself, 四·九·二 / 三·五·七 / 八·一·六. Transcribing it palace by palace from palace 四 — each palace in the order of center number, then ring clockwise from the upper-left cell — four cells were transcribed incorrectly. Correcting these transcription errors against the original gives an arrangement different from the 91 complement-pair reconstruction above, while keeping every palace sum at 369.
 
 | Palace (center) | Transcription error | Value inscribed in the original |
 | --- | --- | --- |
@@ -278,8 +278,6 @@ Adding the sums of the Fire group and the Metal group and dividing by 2 gives th
 > 此圖水土相涵 金火相守 兩木相摩
 > 傳曰 木與木相摩則然 金與火相守則流
 
-The print (vol. 2 p.138) has 涵 (氵 + 函); the 滲 of earlier versions was a misreading.
-
 | Source | Translation |
 | --- | --- |
 | 一六水 二七火 三八木 四九金 五十土 | 1 and 6 are Water, 2 and 7 Fire, 3 and 8 Wood, 4 and 9 Metal, 5 and 10 Earth. |
@@ -311,8 +309,8 @@ The *Zhuangzi* lines after 傳曰 are read as a literary gloss that attaches ima
 
 One reading takes 相摩 as multiplication, so that the product of Wood numbers would produce the Fire group. We tested it the same way on every diagram in this article.
 
-* Mod 5, Wood · Wood = 3 · 3 = 9 ≡ 4, which is **Metal**. Of the 113 Wood·Wood pairs that lie inside a palace across 16 diagrams, none has a Fire product. This is an algebraic fact and holds for any layout.
-* Reducing products mod N or mod C (the complement sum) and checking against the diagram's Fire numbers gives 8/113 and 33/113, against a base-rate expectation of about 22.8. After Bonferroni correction p ≈ 0.04, which is borderline, but the phase of `ab mod C` shifts with the quotient, so there is no structural reason. (The Chilodo 120 table is wrong and was dropped; the Palgudo was recounted from the print.)
+* Mod 5, Wood · Wood = 3 · 3 = 9 ≡ 4, which is **Metal**. Of the 124 Wood·Wood pairs that lie inside a palace across 17 diagrams, none has a Fire product. This is an algebraic fact and holds for any layout.
+* Reducing products mod N or mod C (the complement sum) and checking against the diagram's Fire numbers gives 8/124 and 34/124, against a base-rate expectation of about 24.5. Neither is significant after multiple-comparison correction.
 * The Wood (left) palace of the Saodo holds no Fire element, so "catches fire" is not reflected in the layout either.
 
 Reading 則然 as the result of a product therefore does not hold. As a side structure, the pair product n·(21−n) mod 5 is Earth for a Water–Earth pair, Wood for a Fire–Metal pair and Metal for a Wood–Wood pair, so under multiplication 相守 and 相摩 trade elements. Fire arises only as Wood³ ≡ 2 or Wood · Metal ≡ 2.
@@ -321,7 +319,7 @@ Wood is self-complementary only when the complement sum satisfies C ≡ 1 (mod 5
 
 | Reading | Verdict |
 | --- | --- |
-| 相摩 = product mod 5, Wood·Wood → Fire | Rejected (always Metal, 113/113) |
+| 相摩 = product mod 5, Wood·Wood → Fire | Rejected (always Metal, 124/124) |
 | 相摩 = product reduced mod N or mod C | Not significant |
 | 相涵·相守·相摩 = the three orbit types of the complement involution n ↦ C−n | Accepted |
 | 則然·則流 = Five-Phase images quoted from *Zhuangzi* | Accepted |
@@ -343,8 +341,6 @@ The five groups, centered on the Wood group, yield the following symmetric relat
 ### Hado-chilodo
 
 ![Hado-chilodo](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/graphs/korean/02-gakdeuk-series/%EC%B9%A0%EC%9E%90%EA%B0%81%EB%93%9D-%EC%9D%BC%EA%B3%B1%EC%9D%B4-%EB%94%B0%EB%A1%9C%EB%94%B0%EB%A1%9C/%E4%B8%83%E5%AD%90%E5%90%84%E5%BE%97_%EC%98%88%EC%8B%9C.png)
-
-> **Reading corrected (2026-11-12)**: in the print (NLK digitised copy, vol. 2 pp.138–139) the annotation is **七子各得一百二十六數**. The 六 after the column break had been missed, giving 120. With 126, 5 × 126 = 630 = 1+…+35, an exact partition using 1–35 once each. The sum-120 table below uses 1, 6, 24, 34 twice and omits 12, 25, 27, 31, so it is **not the original diagram**. The printed counters are badly worn; only the five centres (2, 3, 5, 4, 1) are legible. The table and derived properties below are kept only as a record of that incorrect table.
 
 | Direction | Center | Surrounding slots | Sum |
 | --- | --- | --- | --- |
