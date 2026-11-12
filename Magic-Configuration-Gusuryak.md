@@ -12,22 +12,7 @@ The Jisu-guimundo (地數龜文圖, "earthly-number tortoise-pattern diagram") p
 
 ![Jisu-guimundo, nine hexagons](https://raw.githubusercontent.com/gg582/gusuryak-translation/refs/heads/graphs/korean/02-gakdeuk-series/%EC%A7%80%EC%88%98%EA%B7%80%EB%AC%B8%EB%8F%84-%EC%9B%90%EB%AC%B8-%ED%95%B4%EC%84%9D/assets/jisuguimundo_9hex.png)
 
-The figure shows one arrangement on this nine-hexagon, thirty-vertex structure in which every hexagon sums to 93. When the hexagon sums are added up, some vertices are counted once, some twice and some three times, so different arrangements can give different hexagon sums.
-
-### A simple construction
-
-The simplest construction is as follows (step-by-step figures are in the LibreWiki article [지수귀문도](https://librewiki.net/wiki/%EC%A7%80%EC%88%98%EA%B7%80%EB%AC%B8%EB%8F%84)). Colour adjacent vertices alternately blue and yellow. The blue vertices can then be filled so that they increase by 1 towards the lower left and by 4 towards the lower right, and the yellow vertices so that they decrease by 1 and by 4 in the same directions. The hexagon sum of an arrangement built this way differs from the Gusuryak's 93. The method also works when the hexagons form a square array, and other arrangements arise from starting at the top yellow vertex or from filling alternately upwards and downwards.
-
-1. Colour the top vertex blue and its neighbours yellow, so that adjacent vertices always have different colours.
-2. Write 1 at the top vertex.
-3. Write 2 at the top vertex of the hexagon to the lower left.
-4. Write 3 to the lower left of 2, and 4 to the lower left of 3.
-5. Write 5 at the lower right of the hexagon containing 1.
-6. As in steps 3–4, fill 6–8 going down to the lower left.
-7. Fill 9–12 and 13–15 in the same way.
-8. Write 16 at the bottom yellow vertex.
-9. In the opposite direction to 1↙2, fill 17, 18, 19 going up ↗ from the yellow vertex.
-10. Write 20 at the yellow vertex to the upper left of 16 and fill 21, 22, 23 going ↗ as in step 9. Fill 24–27 and 28–30 in the same way.
+The figure shows one arrangement on this nine-hexagon, thirty-vertex structure in which every hexagon sums to 93. When the hexagon sums are added up, some vertices are counted once, some twice and some three times, so different arrangements can give different hexagon sums.[^construction]
 
 ### Source text and basic numbers
 
@@ -62,6 +47,8 @@ The phrase 九宮化爲十二宮 can be read as a regrouping of the space by res
 * **Chinese remainder theorem**: combining the coprime systems mod 3 (axes), mod 4 (directions) and mod 5 (phases) fixes a position uniquely with period lcm(3, 4, 5) = 60.
 
 The full analysis is in the repository: [Jisu-guimundo source interpretation](https://github.com/gg582/gusuryak-translation/tree/graphs/english/02-gakdeuk-series/jisu-guimundo-source-interpretation).
+
+[^construction]: A simple construction: colour the top vertex blue and adjacent vertices alternately yellow, and write 1 at the top. Fill the blue vertices going down to the lower left by steps of 1 (2, 3, 4); start the next line at 5, the lower right of the hexagon containing 1, and fill 6–8; fill 9–12 and 13–15 in the same way. For the yellow vertices, write 16 at the bottom and go up ↗ with 17–19; start again at 20, upper left of 16, with 21–23, and fill 24–27 and 28–30 in the same way. Blue vertices then increase by 1 towards the lower left and by 4 towards the lower right from hexagon to hexagon, and yellow vertices decrease by the same amounts, so every hexagon has the same sum. That sum differs from the Gusuryak's 93. The method also works for a square array of hexagons, and starting at the top yellow vertex or filling alternately upwards and downwards gives further arrangements.
 
 ## Jisu-yong-yukdo
 
