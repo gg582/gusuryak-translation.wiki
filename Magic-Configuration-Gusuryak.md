@@ -2,6 +2,10 @@ In [[최석정]]'s [[구수략]], [[마법진]] — magic configurations, a modi
 
 Here, keeping the expression of the original text, when a partial-sum rule is present we call it N-ja-gakdeuk (N子各得), stating the partial-sum condition explicitly.
 
+As stated in the Gusuryak, n ≡ 1 (mod 5) is labelled Water, and the remainders 2, 3, 4, 0 are labelled Fire, Wood, Metal and Earth in that order.
+
+Sources: National Library of Korea, Song Sang-yong collection, call no. 410.911-14-1, and the annotated translation by Jung Hae-nam and Heo Min, *Gusuryak* (Gyowoosa, 2006, ISBN 89-8172-595-0).
+
 ## Jisu-guimundo
 [[지수귀문도]]
 
@@ -180,17 +184,19 @@ In this reading, the 91 complement-pair rule mostly disappears, and instead a **
 
 | Palace (center) | Ring of 8 | Ring sum | Total | Missing mod-9 residue |
 | --- | --- | --- | --- | --- |
-| 八 (8) | 16, 51, 56, 27, 64, 32, 40, 75 | 361 | 369 | 8 |
-| 一 (1) | 69, 34, 77, 12, 53, 58, 45, 20 | 368 | 369 | 1 |
-| 六 (6) | 38, 79, 14, 63, 22, 46, 30, 71 | 363 | 369 | 6 |
-| 三 (3) | 11, 76, 60, 36, 19, 68, 52, 44 | 366 | 369 | 3 |
-| 五 (5) | 29, 24, 62, 37, 70, 81, 48, 13 | 364 | 369 | 5 |
-| 七 (7) | 74, 26, 55, 31, 42, 50, 66, 18 | 362 | 369 | 7 |
 | 四 (4) | 15, 80, 61, 23, 28, 72, 39, 47 | 365 | 369 | 4 |
 | 九 (9) | 49, 57, 17, 73, 41, 25, 65, 33 | 360 | 369 | 0 |
 | 二 (2) | 54, 43, 67, 10, 59, 21, 78, 35 | 367 | 369 | 2 |
+| 三 (3) | 11, 76, 60, 36, 19, 68, 52, 44 | 366 | 369 | 3 |
+| 五 (5) | 29, 24, 62, 37, 70, 81, 48, 13 | 364 | 369 | 5 |
+| 七 (7) | 74, 26, 55, 31, 42, 50, 66, 18 | 362 | 369 | 7 |
+| 八 (8) | 16, 51, 56, 27, 64, 32, 40, 75 | 361 | 369 | 8 |
+| 一 (1) | 69, 34, 77, 12, 53, 58, 45, 20 | 368 | 369 | 1 |
+| 六 (6) | 38, 79, 14, 63, 22, 46, 30, 71 | 363 | 369 | 6 |
 
 The nine numbers belonging to residue class r (mod 9), {r, r+9, …, r+72}, are spread one per palace across the nine palaces, and in the palace whose center is r only r itself (the center) remains. The annotated sum 369 holds together with this mod-9 distribution rule.
+
+The annotated translation of Jung and Heo (Gyowoosa, 2006, p. 210) notes that this figure is found neither in the *Yang Hui suanfa* nor in the *Suanfa tongzong*. It describes the figure as a division of 1–81 into nine groups of nine with equal sums 369, in which 1–9 belong to different groups and are placed as in the Luoshu, and the other eight numbers of each group surround its centre in an octagon.
 
 ## Huchaek-yong-gudo
 
@@ -513,7 +519,9 @@ This is a Cheonsu-yong-odo using all numbers from 1 to 21, carried in Ha-nak-byu
 
 Choi Seok-jeong attached the following note:
 
-"The numbers taken by Yang Hui's diagram skip over the limit and cannot become a rule. Therefore I now revise it as follows, discarding the 15 of the center palace and adding all the outer numbers to obtain 216, answering to the tally of Qian (乾之策). Each palace obtains 54, which is the number of six-nines (六九之數). Making 21 numbers serve as 25 numbers, as before."
+> 楊輝圖取數幕越 不可爲法 故今改定如此 去中宮十五 外合得二百一十六 應乾之策 每宮各得五十四爲六九之數 ○二十一子作二十五子用同前
+
+"In Yang Hui's diagram the numbers taken overstep (幕越) the proper sequence, so it cannot serve as a rule. I have therefore revised it as shown here. Leaving aside the 15 of the central palace, the outer counters total 216, which answers to the stalks of *qian* (乾之策); each palace obtains 54, the number six times nine. As before, twenty-one counters are made and twenty-five places used."
 
 This explains the partial sums excluding the center palace, the main characteristic of this diagram.
 
@@ -534,8 +542,8 @@ As in the explanatory text, all sums except the center palace are equal at 54.
 | Water | 1, 6, 11, 16, 21 | 55 | 5 |
 | Fire | 2, 7, 12, 17 | 38 | 4 |
 | Wood | 3, 8, 13, 18 | 42 | 4 |
-| Metal | 4, 9, 14, 19 | 46 | 5 |
-| Earth | 5, 10, 15, 20 | 50 | 3 |
+| Metal | 4, 9, 14, 19 | 46 | 4 |
+| Earth | 5, 10, 15, 20 | 50 | 4 |
 
 ## Nakseo Yukgodo
 
